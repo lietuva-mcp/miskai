@@ -3,9 +3,10 @@ import type { Column } from '#lkmp/markdown'
 import { municipalityName } from '#lkmp/municipalities'
 
 /**
- * One permit's polygon on VMT's map, its values in the service's Lithuanian, as it gives them. Four are null
- * where the layer leaves them out (2026-11-28): cadastral_number for every state forest (88,337 of 160,076),
- * regeneration for most, unit for one and forest_district for five. Every other field every permit has.
+ * One permit's polygon on VMT's map, its values in the service's Lithuanian as it gives them, its area and volume
+ * to two decimals. Four are null where the layer leaves them out (2026-11-28): cadastral_number for every state
+ * forest (88,337 of 160,076), regeneration for most, unit for one and forest_district for five. Every other field
+ * every permit has.
  */
 export type Permit = {
   id: number
@@ -50,8 +51,8 @@ export function permitOf(attributes: Record<string, unknown>): Permit {
     forest_district: optional(a.girininkija),
     quarter: whole(a.kvartalas),
     plots: plots(a.sklypas),
-    area_ha: amount(a.kertamas_plotas),
-    volume_m3: amount(a.turis),
+    area_ha: measured(a.kertamas_plotas),
+    volume_m3: measured(a.turis),
     species: text(a.vyraujantys_medziai),
     cutting_kind: text(a.kirtimo_rusis),
     regeneration: optional(a.atkurimo_budas),
@@ -83,10 +84,14 @@ function whole(value: unknown): number {
   return value
 }
 
-/** A number field, as the service gives it. */
-export function amount(value: unknown): number {
+/**
+ * An area or a volume to two decimals. The layer holds areas as single-precision floats and some volumes with
+ * binary noise (498.99999999999994 for 499, on 101 permits, 2026-11-28), so its sums of them carry noise past the
+ * second decimal (3238.7999946177006 ha): two decimals are the precision the source really has.
+ */
+export function measured(value: unknown): number {
   if (typeof value !== 'number' || !Number.isFinite(value)) throw new UnreadableError()
-  return value
+  return Math.round(value * 100) / 100
 }
 
 /** A date field, milliseconds since 1970 at a midnight in UTC, as its day. */

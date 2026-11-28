@@ -16,14 +16,18 @@ Zero dependencies: Node's own `fetch`, and nothing else.
 | Tool | What it answers |
 | --- | --- |
 | `miskai_permits_by_parcel` | The valid permits on a private forest's land parcel, by its cadastral number (`3863/0009:0327`), or on any forest quarter, a state one too, by its forest district and quarter (`Matuizų`, `348`), with a plot and the unit if wanted. Up to 100, newest first. |
-| `miskai_permits_near` | How many valid permits have a polygon within 0.1 to 25 km of a point (latitude, longitude), and the nearest 20 (or up to 50), each with its distance and its polygon's centroid. |
-| `miskai_permits_in` | A summary of the valid permits in a municipality, a State Forest Enterprise unit or a forest district, filtered by cutting kind, species and ownership if asked: their count, area and volume, the same by cutting kind and by species, as the service itself sums them, and the newest 10 (or up to 50). |
+| `miskai_permits_near` | How many valid permits have a polygon within 0.1 to 25 km of a point (latitude, longitude), and 20 of them (or up to 50), each with its distance and its polygon's centroid: the nearest, or with `issued_since` the newest, newest first and then nearest. |
+| `miskai_permits_in` | A summary of the valid permits in a municipality, a State Forest Enterprise unit or a forest district: their count, area and volume, the same by cutting kind and by species, as the service itself sums them, and the newest 10 (or up to 50). |
 | `miskai_permit` | One permit by its id, every field, and its polygon as GeoJSON, simplified to about 5 m. |
+
+Both take the same filters: `cutting_kind`, `species` and `ownership`, matched in any case as the map writes them, and
+`issued_since`, the permits valid from that day or later.
 
 Every permit has its id, type, status, validity, cadastral number (private forests), municipality, unit, forest
 district, quarter and plots, area (ha), volume (m³), dominant species, cutting kind, regeneration and ownership.
 Answers are Markdown: a table, or `**Label:** value` lines, values in Lithuanian as the map gives them, `—` where it
-gives none.
+gives none. Areas and volumes are to two decimals: the layer holds areas as single-precision floats, and its sums of
+them carry noise past the second decimal (`3238.7999946177006` ha).
 
 "Valid" is every permit not cancelled whose validity ends today or later, including ones that start later; with
 `valid_on`, those valid on that day.

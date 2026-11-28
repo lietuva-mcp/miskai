@@ -1,0 +1,163 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(padalinys = 'Varėnos') AND (galioja_nuo >= DATE '2026-11-01') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"ObjectId\",\"outStatisticFieldName\":\"n\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"kertamas_plotas\",\"outStatisticFieldName\":\"ha\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"turis\",\"outStatisticFieldName\":\"m3\"}]",
+  "groupByFieldsForStatistics": "kirtimo_rusis",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "n",
+    "type": "esriFieldTypeInteger",
+    "alias": "n",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "ha",
+    "type": "esriFieldTypeDouble",
+    "alias": "ha",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "m3",
+    "type": "esriFieldTypeDouble",
+    "alias": "m3",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "kirtimo_rusis",
+    "type": "esriFieldTypeString",
+    "alias": "kirtimo_rusis",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "n": 13,
+     "ha": 12.300000056624413,
+     "m3": 587.91,
+     "kirtimo_rusis": "Atrankinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 24,
+     "ha": 61.70000020414591,
+     "m3": 715.37,
+     "kirtimo_rusis": "Atrankinis sanitarinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 11,
+     "ha": 7.800000049173832,
+     "m3": 1488.24,
+     "kirtimo_rusis": "Atvejinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 4,
+     "ha": 2.600000023841858,
+     "m3": 184,
+     "kirtimo_rusis": "Atvejinių miško kirtimų paskutinis atvejis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 27,
+     "ha": 35.400000274181366,
+     "m3": 2318.95,
+     "kirtimo_rusis": "Einamasis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 28,
+     "ha": 38.80000011622906,
+     "m3": 5,
+     "kirtimo_rusis": "Jaunuolynų ugdymas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 3,
+     "ha": 10,
+     "m3": 29,
+     "kirtimo_rusis": "Kiti specialieji miško kirtimai (savo reikmėms)"
+    }
+   },
+   {
+    "attributes": {
+     "n": 3,
+     "ha": 9.299999833106995,
+     "m3": 78.52000000000001,
+     "kirtimo_rusis": "Kiti specialieji tarpiniai miško kirtimai"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 1.100000023841858,
+     "m3": 46.81,
+     "kirtimo_rusis": "Medynų ir krūmynų pertvarkymo kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 55,
+     "ha": 68.40000001341105,
+     "m3": 8356.489999999996,
+     "kirtimo_rusis": "Miško lydimo kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 33,
+     "ha": 36.50000011175871,
+     "m3": 8072.219999999999,
+     "kirtimo_rusis": "Plynas kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 1.7000000476837158,
+     "m3": 732,
+     "kirtimo_rusis": "Plynas sanitarinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 13,
+     "ha": 46.79999986290932,
+     "m3": 855.2700000000001,
+     "kirtimo_rusis": "Retinimas"
+    }
+   }
+  ]
+ }
+}

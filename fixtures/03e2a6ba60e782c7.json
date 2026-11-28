@@ -1,0 +1,433 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(galioja_nuo >= DATE '2026-11-01') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "geometry": "24.55,54.2",
+  "geometryType": "esriGeometryPoint",
+  "inSR": "4326",
+  "spatialRel": "esriSpatialRelIntersects",
+  "distance": "10",
+  "units": "esriSRUnit_Kilometer",
+  "outFields": "ObjectId,galioja_nuo",
+  "orderByFields": "galioja_nuo DESC",
+  "returnGeometry": "false",
+  "returnCentroid": "true",
+  "outSR": "4326",
+  "geometryPrecision": "5",
+  "resultRecordCount": "2000"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 4326,
+   "latestWkid": 4326
+  },
+  "fields": [
+   {
+    "name": "ObjectId",
+    "type": "esriFieldTypeOID",
+    "alias": "ObjectId",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "galioja_nuo",
+    "type": "esriFieldTypeDate",
+    "alias": "galioja_nuo",
+    "sqlType": "sqlTypeTimestamp2",
+    "length": 8,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "ObjectId": 440551,
+     "galioja_nuo": 1795132800000
+    },
+    "centroid": {
+     "x": 24.47549,
+     "y": 54.25687
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440598,
+     "galioja_nuo": 1795132800000
+    },
+    "centroid": {
+     "x": 24.40231,
+     "y": 54.19869
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440628,
+     "galioja_nuo": 1795132800000
+    },
+    "centroid": {
+     "x": 24.41051,
+     "y": 54.19462
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440634,
+     "galioja_nuo": 1795132800000
+    },
+    "centroid": {
+     "x": 24.41257,
+     "y": 54.19524
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440134,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.60639,
+     "y": 54.13368
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440135,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.60565,
+     "y": 54.132
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440136,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.60532,
+     "y": 54.13224
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440169,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.57805,
+     "y": 54.27301
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440170,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.57416,
+     "y": 54.27063
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440171,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.58261,
+     "y": 54.27572
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440172,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.57416,
+     "y": 54.27063
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440173,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.56525,
+     "y": 54.26519
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440260,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.55842,
+     "y": 54.23672
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440261,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.56214,
+     "y": 54.24149
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 440262,
+     "galioja_nuo": 1794960000000
+    },
+    "centroid": {
+     "x": 24.55932,
+     "y": 54.23215
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437882,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.56181,
+     "y": 54.24281
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438157,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.55762,
+     "y": 54.2367
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438158,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.55856,
+     "y": 54.23168
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438197,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.59932,
+     "y": 54.2734
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438265,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.56865,
+     "y": 54.14146
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438268,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.60147,
+     "y": 54.27275
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438270,
+     "galioja_nuo": 1794528000000
+    },
+    "centroid": {
+     "x": 24.59947,
+     "y": 54.27373
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 438060,
+     "galioja_nuo": 1794441600000
+    },
+    "centroid": {
+     "x": 24.58757,
+     "y": 54.28081
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437661,
+     "galioja_nuo": 1794355200000
+    },
+    "centroid": {
+     "x": 24.65418,
+     "y": 54.13496
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437662,
+     "galioja_nuo": 1794355200000
+    },
+    "centroid": {
+     "x": 24.65341,
+     "y": 54.13607
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437748,
+     "galioja_nuo": 1794355200000
+    },
+    "centroid": {
+     "x": 24.65418,
+     "y": 54.13496
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437753,
+     "galioja_nuo": 1794355200000
+    },
+    "centroid": {
+     "x": 24.57997,
+     "y": 54.28066
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437481,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.58608,
+     "y": 54.25324
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437483,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.58799,
+     "y": 54.25158
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437484,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.58799,
+     "y": 54.25158
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437485,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.5842,
+     "y": 54.25075
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437486,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.58481,
+     "y": 54.25143
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437513,
+     "galioja_nuo": 1794268800000
+    },
+    "centroid": {
+     "x": 24.58944,
+     "y": 54.25272
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437177,
+     "galioja_nuo": 1794182400000
+    },
+    "centroid": {
+     "x": 24.57168,
+     "y": 54.14135
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437250,
+     "galioja_nuo": 1794182400000
+    },
+    "centroid": {
+     "x": 24.44723,
+     "y": 54.19215
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437002,
+     "galioja_nuo": 1793923200000
+    },
+    "centroid": {
+     "x": 24.61926,
+     "y": 54.14225
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437003,
+     "galioja_nuo": 1793923200000
+    },
+    "centroid": {
+     "x": 24.61526,
+     "y": 54.14289
+    }
+   },
+   {
+    "attributes": {
+     "ObjectId": 437007,
+     "galioja_nuo": 1793923200000
+    },
+    "centroid": {
+     "x": 24.61825,
+     "y": 54.14227
+    }
+   }
+  ]
+ }
+}

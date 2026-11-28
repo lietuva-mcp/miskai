@@ -22,7 +22,8 @@ test('the permits near a point as a table, nearest first, each with its distance
   assert.deepEqual(labelsOf(answer.text), {
     Valid: `on ${TODAY} or later`,
     'Permits within 2 km': '36',
-    Nearest: '5',
+    Order: 'nearest first',
+    Shown: '5',
   })
   assert.equal(lastLine(answer.text), SOURCE_LINE)
   const rows = tableOf(answer.text, null)
@@ -123,5 +124,92 @@ test('bad arguments are refused before the map is asked', async () => {
     assert.equal(answer.isError, true, `${JSON.stringify(args)} answered ${answer.text}`)
     assert.match(answer.text, said)
   }
+  assert.equal(layer.seen.length, 0)
+})
+
+test("near takes the summary's filters, each resolved the same way", async () => {
+  const { client, layer } = await world()
+  const answer = await client.call(TOOL, {
+    ...VARENA,
+    radius_km: 5,
+    ownership: 'Privati',
+    cutting_kind: 'plynas kirtimas',
+    limit: 5,
+  })
+  assert.equal(answer.isError, false, answer.text)
+  const labels = labelsOf(answer.text)
+  assert.deepEqual(
+    [labels['Cutting kind'], labels.Ownership, labels.Order],
+    ['Plynas kirtimas', 'privati', 'nearest first'],
+  )
+  const rows = tableOf(answer.text, null)
+  assert.ok(rows.length > 0)
+  for (const row of rows) {
+    assert.deepEqual([row.Ownership, row['Cutting kind']], ['privati', 'Plynas kirtimas'])
+  }
+  const counted = layer.seen.find((q) => q.returnCountOnly === 'true')
+  assert.equal(
+    counted?.where,
+    "(kirtimo_rusis = 'Plynas kirtimas') AND (nuosavybes_forma = 'privati') AND " +
+      `(galioja_iki >= DATE '${TODAY}' AND leid_busena <> 'CANCELLED')`,
+  )
+  const refused = await client.call(TOOL, { ...VARENA, radius_km: 5, cutting_kind: 'plynis' })
+  assert.match(
+    refused.text,
+    /^cutting_kind "plynis" is not one VMT's map names; it names .*Plynas kirtimas/,
+  )
+})
+
+test('issued_since answers the newest first, then the nearest, and says so', async () => {
+  const { client, layer } = await world()
+  const answer = await client.call(TOOL, {
+    ...VARENA,
+    radius_km: 10,
+    issued_since: '2026-11-01',
+    limit: 10,
+  })
+  assert.equal(answer.isError, false, answer.text)
+  const labels = labelsOf(answer.text)
+  assert.deepEqual(
+    [labels['Issued since'], labels.Order],
+    ['2026-11-01', 'newest first by Valid from, then nearest'],
+  )
+  const rows = tableOf(answer.text, null)
+  assert.ok(rows.length > 1, answer.text)
+  const keys = rows.map((row) => [row['Valid from'] ?? '', Number(row['Distance (km)'])] as const)
+  for (const [i, [from, distance]] of keys.entries()) {
+    assert.ok(from >= '2026-11-01', `${from} is before issued_since`)
+    const [before, nearer] = keys[i - 1] ?? ['9999', 0]
+    assert.ok(
+      before > from || (before === from && nearer <= distance),
+      'not newest first, then nearest',
+    )
+  }
+  const centroids = layer.seen.find((q) => q.returnCentroid === 'true')
+  assert.deepEqual(
+    [centroids?.distance, centroids?.orderByFields, centroids?.outFields],
+    ['10', 'galioja_nuo DESC', 'ObjectId,galioja_nuo'],
+  )
+  assert.ok(centroids?.where?.startsWith("(galioja_nuo >= DATE '2026-11-01') AND "))
+})
+
+test("the newest cut at the service's limit on one day are an error, not some of that day", async () => {
+  const { client, layer } = await world()
+  layer.edit = (answer, query) => {
+    if (query.returnCentroid !== 'true') return answer
+    const features = answer.features as { attributes: Record<string, unknown> }[]
+    for (const feature of features) feature.attributes.galioja_nuo = 1795737600000
+    return { ...answer, exceededTransferLimit: true }
+  }
+  const answer = await client.call(TOOL, { ...VARENA, radius_km: 10, issued_since: '2026-11-01' })
+  assert.equal(answer.isError, true, answer.text)
+  assert.match(answer.text, /holds more than the \d+ rows one answer here reads/)
+})
+
+test('an issued_since that is no day is refused before the map is asked', async () => {
+  const { client, layer } = await world()
+  const answer = await client.call(TOOL, { ...VARENA, radius_km: 2, issued_since: '2026-11-31' })
+  assert.equal(answer.isError, true, answer.text)
+  assert.equal(answer.text, 'issued_since must be a day written as YYYY-MM-DD, such as 2026-05-01')
   assert.equal(layer.seen.length, 0)
 })
