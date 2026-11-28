@@ -51,5 +51,17 @@
     "mcp",
     "model-context-protocol",
     "claude"
-  ]
+  ],
+  "lietuva": {
+    "domain": "amvmt.lt",
+    "title": "VMT",
+    "kind": "Leidimai kirsti mišką",
+    "summary": "Valid felling permits on a parcel, near a point or in a district, with their cutting kind, species, area and volume.",
+    "description": "The State Forest Service's live map of valid felling permits: what may be cut on a cadastral parcel or forest quarter, permits near a point, totals for a municipality or forest district by cutting kind and species, and one permit with its polygon.",
+    "tags": [
+      "open data",
+      "forestry"
+    ],
+    "dataLicence": null
+  }
 }
