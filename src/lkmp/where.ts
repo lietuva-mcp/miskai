@@ -16,7 +16,9 @@ export function validWhere(valid: Valid): string {
   return `galioja_nuo <= DATE '${valid.on}' AND ${ends} AND ${live}`
 }
 
-/** Every one of clauses, each in its brackets. */
+/** Every one of clauses, each in its brackets where there are several. */
 export function allOf(clauses: string[]): string {
+  const [only] = clauses
+  if (clauses.length === 1 && only !== undefined) return only
   return clauses.map((clause) => `(${clause})`).join(' AND ')
 }

@@ -163,3 +163,14 @@ test('an id that is no whole number is refused before the map is asked', async (
   }
   assert.equal(layer.seen.length, 0)
 })
+
+test("a permit's volume the layer gives with float noise is to two decimals", async () => {
+  const { client, layer } = await world()
+  layer.edit = (answer) => {
+    const [feature] = answer.features as { properties: Record<string, unknown> }[]
+    if (feature !== undefined) feature.properties.turis = 498.99999999999994
+    return answer
+  }
+  const answer = await client.call(TOOL, { id: 12604589 })
+  assert.equal(labelsOf(answer.text)['Volume (m³)'], '499')
+})

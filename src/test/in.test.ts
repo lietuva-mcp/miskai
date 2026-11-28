@@ -150,3 +150,51 @@ test('names the map does not hold, or more than one area, are refused, saying wh
     assert.match(answer.text, said)
   }
 })
+
+test('issued_since keeps the permits valid from that day on, in the totals and the newest', async () => {
+  const { client, layer } = await world()
+  const answer = await client.call(TOOL, { unit: 'Varėnos', issued_since: '2026-11-01', limit: 5 })
+  assert.equal(answer.isError, false, answer.text)
+  assert.equal(labelsOf(answer.text)['Issued since'], '2026-11-01')
+  for (const row of tableOf(answer.text, '### Newest 5')) {
+    assert.ok((row['Valid from'] ?? '') >= '2026-11-01', row['Valid from'])
+  }
+  const summed = layer.seen.filter((q) => q.outStatistics !== undefined)
+  assert.ok(
+    summed.length === 3 &&
+      summed.every((q) => q.where?.includes("galioja_nuo >= DATE '2026-11-01'")),
+  )
+  const all = await client.call(TOOL, { unit: 'Varėnos', limit: 5 })
+  assert.ok(Number(labelsOf(answer.text).Permits) < Number(labelsOf(all.text).Permits))
+})
+
+// The layer holds areas as single-precision floats: its sums carry noise past the second decimal.
+test('every area and volume is to two decimals, the precision the layer holds them at', async () => {
+  const { client, layer } = await world()
+  layer.edit = (answer, query) => {
+    if (query.outStatistics === undefined) return answer
+    for (const feature of answer.features as { attributes: Record<string, unknown> }[]) {
+      feature.attributes.ha = 3238.7999946177006
+      feature.attributes.m3 = 189852.32999999996
+    }
+    return answer
+  }
+  const answer = await client.call(TOOL, { unit: 'Varėnos', limit: 3 })
+  assert.equal(answer.isError, false, answer.text)
+  const labels = labelsOf(answer.text)
+  assert.deepEqual([labels['Area (ha)'], labels['Volume (m³)']], ['3238.8', '189852.33'])
+  for (const row of tableOf(answer.text, '### By species')) {
+    assert.deepEqual([row['Area (ha)'], row['Volume (m³)']], ['3238.8', '189852.33'])
+  }
+  layer.edit = null
+  const real = await client.call(TOOL, {
+    municipality: 'Varėnos rajono',
+    cutting_kind: 'Plynas kirtimas',
+  })
+  for (const value of [
+    labelsOf(real.text)['Area (ha)'],
+    ...tableOf(real.text, '### By species').map((r) => r['Area (ha)']),
+  ]) {
+    assert.match(value ?? '', /^\d+(\.\d{1,2})?$/, `${value} is not to two decimals`)
+  }
+})

@@ -1,10 +1,11 @@
 import { ArgumentError } from '#errors/argument-error'
 import { UnreadableError } from '#errors/unreadable-error'
 import { limitFrom, textFrom, validFrom } from '#lkmp/args'
-import { amount, PERMIT_COLUMNS, PERMIT_FIELDS, permitOf } from '#lkmp/fields'
+import { measured, PERMIT_COLUMNS, PERMIT_FIELDS, permitOf } from '#lkmp/fields'
+import { FILTER_PROPERTIES, FILTERING, type Filters, filtered, filtersFrom } from '#lkmp/filters'
 import type { Feature } from '#lkmp/layer'
 import { ANSWERED, type LkmpMap, readOnly, sourceLine, VALIDITY, validity } from '#lkmp/map'
-import { type Column, type Line, lines, markdown, table } from '#lkmp/markdown'
+import { type Column, lines, markdown, table } from '#lkmp/markdown'
 import { municipalityCode, municipalityName } from '#lkmp/municipalities'
 import { Field } from '#lkmp/vocabulary'
 import { allOf, literal, validWhere } from '#lkmp/where'
@@ -17,7 +18,7 @@ const MAX_PERMITS = 50
 type Group = { name: string | null; count: number; area: number | null; volume: number | null }
 
 /** The area asked and the filters on it: what the answer calls them, and their where clauses. */
-type Selection = { title: string; filters: Line[]; clauses: string[] }
+type Selection = { title: string; filters: Filters; clauses: string[] }
 
 /** The statistics asked of the area and of each group: count, and the area and volume summed. */
 const STATISTICS = JSON.stringify([
@@ -41,11 +42,10 @@ export function permitsInTool(map: LkmpMap): Tool {
     description:
       "A summary of the felling permits in one area, from VMT's live map of permits (atvira.amvmt.lt, updated " +
       'daily), as the service itself counts and sums them: in a municipality, a State Forest Enterprise unit ' +
-      '(padalinys) or a forest district (girininkija, with its unit where two share a name), filtered by cutting ' +
-      'kind, dominant species and ownership if asked. How many there are, their total area (ha) and volume (m³), ' +
-      'the same by cutting kind and by species, and the newest of them in full, ' +
-      `${DEFAULT_PERMITS} unless limit says (at most ${MAX_PERMITS}). Names are matched in any case, as VMT's map ` +
-      `writes them (a name it does not hold is refused, with the ones it does). ${VALIDITY} ${ANSWERED}`,
+      `(padalinys) or a forest district (girininkija, with its unit where two share a name). ${FILTERING} How ` +
+      'many there are, their total area (ha) and volume (m³), to two decimals, the same by cutting kind and by ' +
+      `species, and the newest of them in full, ${DEFAULT_PERMITS} unless limit says (at most ${MAX_PERMITS}). ` +
+      `Areas are matched in any case too. ${VALIDITY} ${ANSWERED}`,
     inputSchema: {
       type: 'object',
       properties: {
@@ -56,9 +56,7 @@ export function permitsInTool(map: LkmpMap): Tool {
         },
         unit: { type: 'string', description: 'A unit (padalinys), such as "Varėnos".' },
         forest_district: { type: 'string', description: 'A forest district, such as "Matuizų".' },
-        cutting_kind: { type: 'string', description: 'Such as "Plynas kirtimas".' },
-        species: { type: 'string', description: 'A dominant species, such as "Pušis".' },
-        ownership: { type: 'string', description: '"valstybinė" or "privati".' },
+        ...FILTER_PROPERTIES,
         valid_on: { type: 'string', description: 'A day, YYYY-MM-DD: permits valid on it.' },
         limit: { type: 'integer', minimum: 1, maximum: MAX_PERMITS },
       },
@@ -94,11 +92,7 @@ export function permitsInTool(map: LkmpMap): Tool {
       const [total] = groups(all.features, null)
       const heading = `## Felling permits in ${selection.title}`
       if (total === undefined || total.count === 0) {
-        const filtered = selection.filters.map(
-          ([label, value]) => `${label.toLowerCase()} ${value}`,
-        )
-        const some = filtered.length === 0 ? '' : ` (${filtered.join(', ')})`
-        const none = `No permits in ${selection.title}${some} are valid ${validity(valid)}.`
+        const none = `No permits in ${selection.title}${filtered(selection.filters)} are valid ${validity(valid)}.`
         return markdown([heading, none, sourceLine(map.today())])
       }
       const permits = newest.features.map((feature) => permitOf(feature.attributes))
@@ -106,7 +100,7 @@ export function permitsInTool(map: LkmpMap): Tool {
         heading,
         lines([
           ['Valid', validity(valid)],
-          ...selection.filters,
+          ...selection.filters.lines,
           ['Permits', total.count],
           ['Area (ha)', total.area],
           ['Volume (m³)', total.volume],
@@ -141,35 +135,21 @@ async function selectionFrom(
     )
   }
   const code = asked.municipality === null ? null : municipalityCode(asked.municipality)
+  const filters = await filtersFrom(args, map, signal)
   const resolve = (field: Field, name: string | null) =>
     name === null ? Promise.resolve(null) : map.vocabulary.resolved(field, name, signal)
-  const [unit, district, kind, species, ownership] = await Promise.all([
+  const [unit, district] = await Promise.all([
     resolve(Field.unit, asked.unit),
     resolve(Field.district, asked.district),
-    resolve(Field.kind, textFrom(args, 'cutting_kind')),
-    resolve(Field.species, textFrom(args, 'species')),
-    resolve(Field.ownership, textFrom(args, 'ownership')),
   ])
-  const equal: [string, string | null][] = [
-    ['padalinys', unit],
-    ['girininkija', district],
-    ['kirtimo_rusis', kind],
-    ['vyraujantys_medziai', species],
-    ['nuosavybes_forma', ownership],
-  ]
-  const clauses = equal.flatMap(([field, value]) =>
-    value === null ? [] : [`${field} = ${literal(value)}`],
-  )
-  if (code !== null) clauses.unshift(`savivaldybe = ${code}`)
-  const filters: Line[] = [
-    ['Cutting kind', kind],
-    ['Species', species],
-    ['Ownership', ownership],
-  ]
+  const area: string[] = []
+  if (code !== null) area.push(`savivaldybe = ${code}`)
+  if (unit !== null) area.push(`padalinys = ${literal(unit)}`)
+  if (district !== null) area.push(`girininkija = ${literal(district)}`)
   return {
     title: titleOf({ code, unit, district }),
-    filters: filters.filter(([, value]) => value !== null),
-    clauses,
+    filters,
+    clauses: [...area, ...filters.clauses],
   }
 }
 
@@ -194,7 +174,7 @@ function groups(features: Feature[], field: string | null): Group[] {
       const name = field === null ? null : a[field]
       if (name !== null && typeof name !== 'string') throw new UnreadableError()
       if (typeof a.n !== 'number') throw new UnreadableError()
-      const summed = (value: unknown) => (value === null ? null : amount(value))
+      const summed = (value: unknown) => (value === null ? null : measured(value))
       return { name: name ?? null, count: a.n, area: summed(a.ha), volume: summed(a.m3) }
     })
     .sort((x, y) => y.count - x.count || String(x.name).localeCompare(String(y.name), 'lt'))

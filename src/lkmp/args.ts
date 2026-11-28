@@ -10,16 +10,22 @@ const DAY = /^(\d{4})-(\d{2})-(\d{2})$/
 
 /** The valid_on argument, a real day from 2000 to 2100, or today and later where it is left out. */
 export function validFrom(args: Record<string, unknown>, today: string): Valid {
-  const asked = args.valid_on ?? null
-  if (asked === null) return { on: today, or_later: true }
+  const on = dayFrom(args, 'valid_on')
+  return on === null ? { on: today, or_later: true } : { on, or_later: false }
+}
+
+/** A day argument, YYYY-MM-DD, a real day from 2000 to 2100, or null where it is left out. */
+export function dayFrom(args: Record<string, unknown>, name: string): string | null {
+  const asked = args[name] ?? null
+  if (asked === null) return null
   const [, year = '', month = '', day = ''] =
     typeof asked === 'string' ? (DAY.exec(asked) ?? []) : []
   const date = new Date(Date.UTC(Number(year), Number(month) - 1, Number(day)))
   const real = year !== '' && date.toISOString().slice(0, 10) === asked
   if (!real || year < '2000' || year > '2100') {
-    throw new ArgumentError('valid_on must be a day written as YYYY-MM-DD, such as 2026-05-01')
+    throw new ArgumentError(`${name} must be a day written as YYYY-MM-DD, such as 2026-05-01`)
   }
-  return { on: asked as string, or_later: false }
+  return asked as string
 }
 
 /** How many to answer, and how many at most. */
