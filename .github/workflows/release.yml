@@ -1,7 +1,7 @@
 name: release
 
 # A v* tag publishes that version to npm through trusted publishing (OIDC): no token is stored anywhere, and npm
-# attaches provenance. Bump the version, then push the tag vX.Y.Z; nothing else publishes.
+# attaches provenance. The Release agent bumps the version and pushes the tag; nothing else publishes.
 on:
   push:
     tags: ['v*']
