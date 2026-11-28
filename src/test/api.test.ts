@@ -144,7 +144,7 @@ test('a redirect on the API is followed, in its own turn', async () => {
   assert.equal(answer.isError, false, answer.text)
   assert.deepEqual(api.seen.slice(since), [PERMITS_QUERY, PERMITS_QUERY])
   const [first = 0, second = 0] = api.arrived.slice(since)
-  assert.ok(second - first >= pace - 5, `the redirect came ${second - first} ms after its request`)
+  assert.ok(second - first >= pace - 15, `the redirect came ${second - first} ms after its request`)
 })
 
 test('a redirect off the API is refused, and the other origin never asked', async () => {

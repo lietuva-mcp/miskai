@@ -18,12 +18,13 @@ test('the API is asked at most once per pace, a fault asked again in its turn, t
   // A cold call: the fault and its retry, five more classifiers, the last change and the parcel's permits.
   assert.equal(rest.length, 7, api.seen.join(' '))
   assert.ok((first ?? Number.POSITIVE_INFINITY) - started < PACE_MS, 'the first request waited')
-  // Turns are spaced, not arrivals: the first request's arrival carries a cold connection's few milliseconds more.
+  // Turns are spaced, not arrivals: a request on a new connection arrives tens of milliseconds after its turn (a CI
+  // runner, 2026-11-28), so each is held to the earliest its turn can be, counted from the call.
   rest.forEach((at, i) => {
-    const gap = at - (api.arrived[i] ?? 0)
+    const earliest = (i + 1) * PACE_MS
     assert.ok(
-      gap >= PACE_MS - 15,
-      `request ${i + 2} came ${gap.toFixed(0)} ms after the one before`,
+      at - started >= earliest - 2,
+      `request ${i + 2} came ${(at - started).toFixed(0)} ms into the call, before its turn at ${earliest}`,
     )
   })
 })
