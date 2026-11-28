@@ -1,0 +1,18 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(padalinys = 'Varėnos') AND (vyraujantys_medziai = 'Bukas') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"ObjectId\",\"outStatisticFieldName\":\"n\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"kertamas_plotas\",\"outStatisticFieldName\":\"ha\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"turis\",\"outStatisticFieldName\":\"m3\"}]",
+  "groupByFieldsForStatistics": "vyraujantys_medziai",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "features": []
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "query": {
+  "f": "json",
+  "where": "1=1",
+  "returnDistinctValues": "true",
+  "outFields": "vyraujantys_medziai",
+  "orderByFields": "vyraujantys_medziai",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "vyraujantys_medziai",
+    "type": "esriFieldTypeString",
+    "alias": "vyraujantys_medziai",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Ąžuolas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Ąžuolas raudonasis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Baltalksnis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Beržas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Blindė"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Bukas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Drebulė"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Eglė"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Gluosnis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Guoba"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Juodalksnis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Kėnis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Kiti kietieji lapuočiai"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Kiti minkštieji lapuočiai"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Kiti spygliuočiai"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Klevas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Liepa"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Maumedis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Pušis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Pušis bankso"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Pušis juodoji"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Pušis kalninė"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Skirpstas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Skroblas"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Tuopa"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Uosis"
+    }
+   },
+   {
+    "attributes": {
+     "vyraujantys_medziai": "Vinkšna"
+    }
+   }
+  ]
+ }
+}

@@ -4,6 +4,6 @@ import { ToolError } from '#errors/tool-error'
 export class TooManyRedirectsError extends ToolError {
   override name = 'TooManyRedirectsError'
   constructor(followed: number) {
-    super(`data.gov.lt's API redirected more than ${followed} times, so nothing was read`)
+    super(`VMT's map service redirected more than ${followed} times, so nothing was read`)
   }
 }

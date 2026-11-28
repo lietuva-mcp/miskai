@@ -1,0 +1,16 @@
+{
+ "query": {
+  "f": "json",
+  "where": "galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED'",
+  "geometry": "24.55,54.2",
+  "geometryType": "esriGeometryPoint",
+  "inSR": "4326",
+  "spatialRel": "esriSpatialRelIntersects",
+  "distance": "2",
+  "units": "esriSRUnit_Kilometer",
+  "returnCountOnly": "true"
+ },
+ "answer": {
+  "count": 36
+ }
+}

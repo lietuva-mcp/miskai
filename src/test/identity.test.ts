@@ -10,11 +10,11 @@ afterEach(closeWorlds)
 
 const MALFORMED = ['', 'a b', '-example.com', 'x) Mozilla/5.0 (', 'x'.repeat(101)]
 
-test('the API is told who is asking, never as a browser', async () => {
-  const { client, api } = await world()
-  await client.call('miskai_permits_by_parcel', { parcel: '1000/0001:1' })
-  assert.ok(api.agents.length > 0)
-  for (const agent of api.agents) {
+test('the map service is told who is asking, never as a browser', async () => {
+  const { client, layer } = await world()
+  await client.call('miskai_permit', { id: 12604589 })
+  assert.ok(layer.agents.length > 0)
+  for (const agent of layer.agents) {
     assert.match(
       agent,
       /^lietuva-mcp-miskai\/\d+\.\d+\.\d+ \(\+https:\/\/github\.com\/lietuva-mcp\/miskai\)$/,
@@ -22,14 +22,14 @@ test('the API is told who is asking, never as a browser', async () => {
   }
 })
 
-test('the API is told who runs the server when someone hosts it', async () => {
-  const { client, api } = await worldWith({
+test('the map service is told who runs the server when someone hosts it', async () => {
+  const { client, layer } = await worldWith({
     pace: TEST_PACE_MS,
     env: { LIETUVA_MCP_OPERATOR: 'example.org' },
   })
-  await client.call('miskai_permits_by_parcel', { parcel: '1000/0001:1' })
+  await client.call('miskai_permit', { id: 12604589 })
   assert.match(
-    api.agents[0] ?? '',
+    layer.agents[0] ?? '',
     /^lietuva-mcp-miskai\/\d+\.\d+\.\d+ \(\+https:\/\/github\.com\/lietuva-mcp\/miskai; operated by example\.org\)$/,
   )
 })

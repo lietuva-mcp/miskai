@@ -1,0 +1,21 @@
+{
+ "query": {
+  "f": "geojson",
+  "where": "id = 1",
+  "outFields": "id,tipas,leid_busena,galioja_nuo,galioja_iki,kadastrinis_nr,padalinys,girininkija,kvartalas,sklypas,kertamas_plotas,turis,vyraujantys_medziai,kirtimo_rusis,atkurimo_budas,nuosavybes_forma,savivaldybe",
+  "returnGeometry": "true",
+  "outSR": "4326",
+  "geometryPrecision": "5",
+  "maxAllowableOffset": "0.00005"
+ },
+ "answer": {
+  "type": "FeatureCollection",
+  "crs": {
+   "type": "name",
+   "properties": {
+    "name": "EPSG:4326"
+   }
+  },
+  "features": []
+ }
+}

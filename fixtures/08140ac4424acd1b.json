@@ -1,0 +1,146 @@
+{
+ "query": {
+  "f": "json",
+  "where": "1=1",
+  "returnDistinctValues": "true",
+  "outFields": "kirtimo_rusis",
+  "orderByFields": "kirtimo_rusis",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "kirtimo_rusis",
+    "type": "esriFieldTypeString",
+    "alias": "kirtimo_rusis",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "kirtimo_rusis": "Atrankinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Atrankinis sanitarinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Atvejinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Atvejinių miško kirtimų paskutinis atvejis"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Biologinės įvairovės palaikymo miško kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Einamasis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Jaunuolynų ugdymas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji miško kirtimai (Bt, D, Gl, Bl kirtimas neplynaisiais kirtimais)"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji miško kirtimai (pagr. naud.)"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji miško kirtimai (savo reikmėms)"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji miško kirtimai (tarp. naud.)"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji pagrindiniai miško kirtimai"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kiti specialieji tarpiniai miško kirtimai"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Kraštovaizdžio formavimo miško kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Medynų ir krūmynų pertvarkymo kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Miško lydimo kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Plynas kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Plynas sanitarinis kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Plynas sanitarinis kirtimas (stich. nelaim. atv.)"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Retinimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Ribinių linijų kirtimas"
+    }
+   },
+   {
+    "attributes": {
+     "kirtimo_rusis": "Supaprastintas atvejinis kirtimas (Labanausko)"
+    }
+   }
+  ]
+ }
+}

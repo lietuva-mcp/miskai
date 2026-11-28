@@ -1,0 +1,115 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(girininkija = 'Merkinės') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"ObjectId\",\"outStatisticFieldName\":\"n\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"kertamas_plotas\",\"outStatisticFieldName\":\"ha\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"turis\",\"outStatisticFieldName\":\"m3\"}]",
+  "groupByFieldsForStatistics": "vyraujantys_medziai",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "n",
+    "type": "esriFieldTypeInteger",
+    "alias": "n",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "ha",
+    "type": "esriFieldTypeDouble",
+    "alias": "ha",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "m3",
+    "type": "esriFieldTypeDouble",
+    "alias": "m3",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "vyraujantys_medziai",
+    "type": "esriFieldTypeString",
+    "alias": "vyraujantys_medziai",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "n": 38,
+     "ha": 34.79999956488609,
+     "m3": 2196.65,
+     "vyraujantys_medziai": "Beržas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 4,
+     "ha": 3.399999961256981,
+     "m3": 134,
+     "vyraujantys_medziai": "Drebulė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 27,
+     "ha": 34.000000461936,
+     "m3": 2279.2299999999996,
+     "vyraujantys_medziai": "Eglė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 25,
+     "ha": 19.80000013113022,
+     "m3": 1196.67,
+     "vyraujantys_medziai": "Juodalksnis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 570,
+     "ha": 1606.5000056996942,
+     "m3": 61851.06000000001,
+     "vyraujantys_medziai": "Pušis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 0.8999999761581421,
+     "m3": 51,
+     "vyraujantys_medziai": "Pušis bankso"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 1.5,
+     "m3": 47.62,
+     "vyraujantys_medziai": "Skroblas"
+    }
+   }
+  ]
+ }
+}

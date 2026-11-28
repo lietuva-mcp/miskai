@@ -1,0 +1,191 @@
+{
+ "query": {
+  "f": "json",
+  "where": "1=1",
+  "returnDistinctValues": "true",
+  "outFields": "padalinys",
+  "orderByFields": "padalinys",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "padalinys",
+    "type": "esriFieldTypeString",
+    "alias": "padalinys",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "padalinys": null
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Anykščių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Biržų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Čepkelių valstybinis rezervatas"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Druskininkų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Dubravos"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Ignalinos"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Joniškio"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Jurbarko"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Kauno miesto miškai"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Kazlų Rūdos"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Kretingos"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Kuršėnų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Mažeikių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Nemenčinės"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Panevėžio"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Prienų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Radviliškio"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Raseinių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Rokiškio"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Šakių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Šalčininkų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Šiaulių miesto savivaldybė"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Šilutės"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Švenčionėlių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Tauragės"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Telšių"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Trakų"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Ukmergės"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Varėnos"
+    }
+   },
+   {
+    "attributes": {
+     "padalinys": "Vilniaus miesto savivaldybė"
+    }
+   }
+  ]
+ }
+}

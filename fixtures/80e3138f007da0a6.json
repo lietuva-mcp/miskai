@@ -1,0 +1,139 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(padalinys = 'Varėnos') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"ObjectId\",\"outStatisticFieldName\":\"n\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"kertamas_plotas\",\"outStatisticFieldName\":\"ha\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"turis\",\"outStatisticFieldName\":\"m3\"}]",
+  "groupByFieldsForStatistics": "vyraujantys_medziai",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "n",
+    "type": "esriFieldTypeInteger",
+    "alias": "n",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "ha",
+    "type": "esriFieldTypeDouble",
+    "alias": "ha",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "m3",
+    "type": "esriFieldTypeDouble",
+    "alias": "m3",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "vyraujantys_medziai",
+    "type": "esriFieldTypeString",
+    "alias": "vyraujantys_medziai",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 4.699999809265137,
+     "m3": 40.94,
+     "vyraujantys_medziai": "Ąžuolas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 358,
+     "ha": 460.6000025421381,
+     "m3": 35616.91000000001,
+     "vyraujantys_medziai": "Beržas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 0.30000001192092896,
+     "m3": 0,
+     "vyraujantys_medziai": "Blindė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 52,
+     "ha": 60.59999991953373,
+     "m3": 7733.240000000001,
+     "vyraujantys_medziai": "Drebulė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 364,
+     "ha": 529.2000012025237,
+     "m3": 30205.570000000003,
+     "vyraujantys_medziai": "Eglė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 1.2000000476837158,
+     "m3": 44.46,
+     "vyraujantys_medziai": "Gluosnis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 142,
+     "ha": 145.80000039190054,
+     "m3": 21301.219999999998,
+     "vyraujantys_medziai": "Juodalksnis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 3,
+     "ha": 3.5999998822808266,
+     "m3": 5,
+     "vyraujantys_medziai": "Kiti minkštieji lapuočiai"
+    }
+   },
+   {
+    "attributes": {
+     "n": 2224,
+     "ha": 5496.19999691844,
+     "m3": 253683.67999999964,
+     "vyraujantys_medziai": "Pušis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 1,
+     "ha": 1.100000023841858,
+     "m3": 263.72,
+     "vyraujantys_medziai": "Skroblas"
+    }
+   }
+  ]
+ }
+}

@@ -1,7 +1,7 @@
 {
   "name": "@lietuva-mcp/miskai",
   "version": "0.1.0",
-  "description": "Lithuania's forest felling permits for Claude and any MCP client: the permits on a cadastral parcel, with the kind of cutting, the quarter and plots, the area and any dates, from the State Forest Service's open data. Zero dependencies.",
+  "description": "Lithuania's valid felling permits for Claude and any MCP client: on a parcel or forest quarter, near a point, summed for an area, and one with its polygon, from the State Forest Service's live map (atvira.amvmt.lt). Zero dependencies.",
   "type": "module",
   "imports": {
     "#*": "./src/*.ts"
@@ -24,7 +24,8 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test \"src/**/*.test.ts\"",
     "format": "biome check --write",
-    "lint": "biome check"
+    "lint": "biome check",
+    "record": "MISKAI_RECORD=1 node --test --test-concurrency=1 \"src/**/*.test.ts\""
   },
   "devDependencies": {
     "@biomejs/biome": "2.5.15",
@@ -45,6 +46,7 @@
     "forestry",
     "felling-permits",
     "leidimai-kirsti-miska",
+    "arcgis",
     "open-data",
     "mcp",
     "model-context-protocol",

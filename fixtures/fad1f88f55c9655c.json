@@ -1,0 +1,1036 @@
+{
+ "query": {
+  "f": "json",
+  "where": "1=1",
+  "returnDistinctValues": "true",
+  "outFields": "girininkija",
+  "orderByFields": "girininkija",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "girininkija",
+    "type": "esriFieldTypeString",
+    "alias": "VMU girininkija",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "girininkija": null
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Agurkiškės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Akmenės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ančios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Anciškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Antaliedės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Antazavės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Arvydų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Asvejos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Aukštadvario"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ąžuoloto"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Bagotosios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Baisogalos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Balandinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Balskų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Baltkojų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Batakių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Beržėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Betygalos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Birštono"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Būginių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Čepkelių valsybinis rezervatas"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Dambravos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Darbėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Daugėliškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Dubingių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Dubysos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Dūkšto"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Dušnionių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ežerėlio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gaižiūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gegužinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gerdžių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Giedraičių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Girelės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Girėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Girios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Glūko"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gražutės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Grūšlaukės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Grūto"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gruzdžių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gudžiūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Gulbinų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Januliškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Jašiūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Josvainių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Juodkrantės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Juodupės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Jūravos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Jūrės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kalvarijos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kalvelių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kamajų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kaniavos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kapčiamiesčio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kapėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Karmėlavos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Karsakiškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kartenos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kauno miesto miškai"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kavarsko"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kazlų Rūdos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kėdainių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kenos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kintų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kražių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Krekenavos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kriklinių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Krosnos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kruonio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kuktiškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kulių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kupiškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Kurtuvėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Labanoro"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Lakajos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Lančiūnavos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Latežerio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Latvelių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Legečių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Leipalingio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Lekėčių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Linkuvos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Marcinkonių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Matuizų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Mažeikių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Merkinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Meškapievio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Meškerinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Meškuičių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Mickūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Mikierių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Minčiagirės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Musteikos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Naujamiesčio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Nemenčinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Neries"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Nidos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Norkaičių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Novos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Obelių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pabradės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Padauguvos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Paežerio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Paežerių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pagramančio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pajevonio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pakruojo"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Palangos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Palomenės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pandėlio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Panemunės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Panerių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Papilės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Parudaminos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pašilės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pašušvio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pasvalio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pašvenčio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pavilnių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pažiužmėlių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Perlojos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pirčiupių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Platelių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Plungės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Poškonių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pravieniškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Punios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Pyvesos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Radviliškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rambyno"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rėkyvos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rietavo"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ringių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ropėjų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rozalimo"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rūdiškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Rūdninkų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ruzgų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sakalinės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šakių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šalčininkėlių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sarios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šaukėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sedos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Semeliškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šernų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šešuolių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šiaulių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šiaulių miesto"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Siesikų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šilutės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šimkaičių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šimonių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Širvintų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sitkūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Skaistgirio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Skapiškio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Smalininkų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Spalviškių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Stemplių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sudvajų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Šunskų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Sutkų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Švenčionių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Taujėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Tauragės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Taurijos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Telšių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Tenenių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Trakų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Troškūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Tverečiaus"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Tverų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Tytuvėnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Ubiškės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Upninkų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Užvenčio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vainagių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vaineikių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vainuto"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vaišniūnų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vaišvydavos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Valakupių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Valkininkų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Varnabūdės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Varnių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Viduklės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vievio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vilnios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vingio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Vyžuonų"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žagarės"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žaliašilio"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žaliosios"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žeimenos"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žėronių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žiežmarių"
+    }
+   },
+   {
+    "attributes": {
+     "girininkija": "Žygmantiškių"
+    }
+   }
+  ]
+ }
+}

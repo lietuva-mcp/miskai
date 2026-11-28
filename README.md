@@ -2,9 +2,10 @@
 
 [![ci](https://github.com/lietuva-mcp/miskai/actions/workflows/ci.yml/badge.svg)](https://github.com/lietuva-mcp/miskai/actions/workflows/ci.yml)
 
-Lithuania's felling permits (leidimai kirsti mišką) for Claude and any MCP client. Ask "what felling permits were
-issued for parcel 5380/0003:2?" or "what cutting was allowed on this parcel, and how many hectares?", and it reads the
-State Forest Service's (Valstybinė miškų tarnyba) open data on get.data.gov.lt.
+Lithuania's valid felling permits (leidimai kirsti mišką) for Claude and any MCP client. Ask "what may be cut on
+parcel 3863/0009:0327?", "what clear-cuts are planned within 3 km of here?" or "how much pine may be felled in Varėna
+district?", and it reads the State Forest Service's (Valstybinė miškų tarnyba, VMT) live map of permits,
+[atvira.amvmt.lt](https://atvira.amvmt.lt), which VMT updates daily.
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
@@ -14,14 +15,21 @@ Zero dependencies: Node's own `fetch`, and nothing else.
 
 | Tool | What it answers |
 | --- | --- |
-| `miskai_permits_by_parcel` | The felling permits on one cadastral parcel (such as `5380/0003:2`, or `538000030002`): each permit's series and number, its forest enterprise and forest district (girininkija), the territory and territorial unit that issued it, the days it was issued or extended, and the forest quarters and plots it covers, each plot with the kind of cutting, its group and the area in hectares. Up to 100 permits, the dated newest first. |
+| `miskai_permits_by_parcel` | The valid permits on a private forest's land parcel, by its cadastral number (`3863/0009:0327`), or on any forest quarter, a state one too, by its forest district and quarter (`Matuizų`, `348`), with a plot and the unit if wanted. Up to 100, newest first. |
+| `miskai_permits_near` | How many valid permits have a polygon within 0.1 to 25 km of a point (latitude, longitude), and the nearest 20 (or up to 50), each with its distance and its polygon's centroid. |
+| `miskai_permits_in` | A summary of the valid permits in a municipality, a State Forest Enterprise unit or a forest district, filtered by cutting kind, species and ownership if asked: their count, area and volume, the same by cutting kind and by species, as the service itself sums them, and the newest 10 (or up to 50). |
+| `miskai_permit` | One permit by its id, every field, and its polygon as GeoJSON, simplified to about 5 m. |
 
-Names are in Lithuanian, as the service writes them (`Plynas kirtimas`, `Pagrindiniai kirtimai`,
-`Kėdainių rajono kontroliuojama teritorija`, `Kauno TP`). Some names reach the open data misread from Windows-1257
-(`Kazlø Rûdos miðkø urëdija`); they are answered repaired (`Kazlų Rūdos miškų urėdija`).
+Every permit has its id, type, status, validity, cadastral number (private forests), municipality, unit, forest
+district, quarter and plots, area (ha), volume (m³), dominant species, cutting kind, regeneration and ownership.
+Answers are Markdown: a table, or `**Label:** value` lines, values in Lithuanian as the map gives them, `—` where it
+gives none.
 
-What it does not do: find permits by territory or by date, read the live register, or name owners (they are not in
-the open data).
+"Valid" is every permit not cancelled whose validity ends today or later, including ones that start later; with
+`valid_on`, those valid on that day.
+
+What it does not do: find a place by its name (give a point, a parcel or a quarter), read permits no longer on the
+map, or name owners (the map has none).
 
 ---
 
@@ -49,51 +57,34 @@ Any other MCP client: run `npx -y @lietuva-mcp/miskai` as a stdio server.
 
 ---
 
-## How it treats the API
+## How it treats VMT
+
+VMT publishes the map as open data ("Atviri duomenys suteikia galimybę stebėti, kur ir kokie darbai yra numatyti")
+but states no licence or terms of use for it, on the map, its ArcGIS items or its own pages, and its host serves no
+robots.txt; every answer credits it as `Valstybinė miškų tarnyba, leidimų kirsti mišką žemėlapis (atvira.amvmt.lt)`
+and says so.
 
 - **It says who it is.** Every request carries `lietuva-mcp-miskai/<version> (+https://github.com/lietuva-mcp/miskai)`
   as its user agent.
+- **It asks the map's own service.** The layer behind the map
+  ([lkmp_data](https://services6.arcgis.com/9d0vtWtIrdsf4pvs/arcgis/rest/services/lkmp_data/FeatureServer/0), an
+  ArcGIS Online feature service), through its public query operation, and nothing else: not the geocoders the map
+  uses, which are VMT's paid services.
 - **It is paced.** At most one request every 250 ms, the first at once. A call whose turn is more than five seconds
-  off is refused, not queued. One call is up to five requests, more for a parcel with many permits, and six more
-  the first time, to read the dataset's names: a few seconds, longer when the API keeps a request waiting, as it
-  does now and then.
-- **It takes no for an answer.** The API fails a request with 500, 502 or 504 now and then by itself, so that one
-  request is sent once more, in its turn, and no more. A refusal (403, 429, 503, a bot check, anything else) is
-  reported and never retried. A redirect is followed only on get.data.gov.lt itself, at most 3 times.
-- **It reads what the portal opens to all.** get.data.gov.lt's robots.txt allows every path to every client, and
-  data.gov.lt has no terms of use beyond each dataset's licence. Its robots.txt asks crawlers for 5 s between
-  requests; this server is no crawler, asks only when a person does, and keeps the 250 ms that
-  [lietuva-mcp/jar](https://github.com/lietuva-mcp/jar) found the same API answers well at (at 100 ms it answered
-  429).
-- **It keeps almost nothing.** The names of measures, territories, units and forest enterprises are read once per
-  process; every other answer is asked for afresh. No cookies, no login.
+  off is refused, not queued. A call is one to four requests; the first that names a unit, district, cutting kind,
+  species or ownership reads that field's names once.
+- **It lets the service count.** Totals come from the service's own statistics; the table is never paged through.
+- **It takes no for an answer.** A 500, 502 or 504, in the status or in the service's answer, is asked once more, in
+  its turn, and no more. A refusal (403, 429, 503, a bot check, anything else) is reported and never retried. A
+  redirect is followed only on the service itself, at most 3 times.
+- **It keeps almost nothing.** No cookies, no login; only the names it matches arguments against, once per process.
 
 Hosting it for other people? Set `LIETUVA_MCP_OPERATOR` to your name, such as `example.com`, and the user agent says
-`operated by example.com`, so the API knows whose many requests come from your address.
+`operated by example.com`, so VMT knows whose many requests come from your address.
 
----
-
-## The data
-
-[Leidimų kirsti mišką statistika](https://data.gov.lt/datasets/2121/), the State Forest Service's statistics of
-felling permits since 2005, published on data.gov.lt under
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Every answer carries its attribution in a `source` field:
-`Valstybinė miškų tarnyba, Leidimų kirsti mišką statistika (open data, data.gov.lt, CC BY 4.0)`. Pass it on with what
-you use.
-
-It is a snapshot, not the live register at [kirtleidimai.amvmt.lt](https://kirtleidimai.amvmt.lt). As of November
-2026:
-
-- it last changed on 2024-02-06, which every answer says in `data_updated`;
-- a permit has no issue date, validity or expiry of its own; the dataset's only dates, its issue or extension days
-  (`prat_data`, "Leidimo išdavimo/pratęsimo data"), are for 824 of its 216,705 permits and notices, all from January
-  2022 to January 2023;
-- many permits of 2023 list no quarters or plots, and some plots no measure; a few permits name no forest
-  enterprise or district, and most plots no part, which the answer gives as `null`;
-- notices (pranešimai, 60,829 of the rows) carry no parcel number, so a parcel's answer holds permits only;
-- quarter numbers are as the permit wrote them: for nearly all, in the numbering in force until the end of 2022,
-  before Lithuania renumbered its forest quarters (VMT's
-  [miškų adresyno keitiklis](https://amvmt.lrv.lt/lt/misku-adresyno-keitiklis/) converts them).
+Municipality names are Registrų centras' address register's
+([get.data.gov.lt](https://get.data.gov.lt/datasets/gov/rc/ar/savivaldybe/Savivaldybe), CC BY 4.0), by the codes the
+map gives.
 
 ---
 
@@ -101,7 +92,8 @@ It is a snapshot, not the live register at [kirtleidimai.amvmt.lt](https://kirtl
 
 ```sh
 pnpm install
-pnpm test        # node --test, against a fake of the API on 127.0.0.1 serving rows saved from it (fixtures/)
+pnpm test        # node --test, against a fake of the service on 127.0.0.1 replaying its answers (fixtures/)
+pnpm record      # asks the real service, paced, for any answer a test needs that fixtures/ lacks, and saves it
 pnpm typecheck
 pnpm lint
 pnpm build       # dist/main.js, the published bundle
@@ -109,8 +101,8 @@ pnpm build       # dist/main.js, the published bundle
 
 Contributing needs Node 24, which runs the TypeScript sources directly.
 
-Not affiliated with Valstybinė miškų tarnyba or data.gov.lt.
+Not affiliated with Valstybinė miškų tarnyba or Esri.
 
 ## License
 
-The code is MIT. The data it reads is CC BY 4.0, Valstybinė miškų tarnyba's.
+The code is MIT. The map's data is VMT's, published as open data with no licence stated.

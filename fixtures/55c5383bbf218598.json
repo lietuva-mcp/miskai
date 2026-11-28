@@ -1,0 +1,19 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(kadastrinis_nr IN ('1000/0001:0001','1000:0001/0001')) AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outFields": "id,tipas,leid_busena,galioja_nuo,galioja_iki,kadastrinis_nr,padalinys,girininkija,kvartalas,sklypas,kertamas_plotas,turis,vyraujantys_medziai,kirtimo_rusis,atkurimo_budas,nuosavybes_forma,savivaldybe",
+  "orderByFields": "galioja_nuo DESC,id",
+  "resultRecordCount": "101",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "features": []
+ }
+}

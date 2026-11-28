@@ -1,35 +1,46 @@
 import type { Config } from '#config'
 import { ConfigError } from '#errors/config-error'
+import { permitsByParcelTool } from '#lkmp/by-parcel'
+import { permitsInTool } from '#lkmp/in'
+import { Layer } from '#lkmp/layer'
+import { permitsNearTool } from '#lkmp/near'
+import { permitTool } from '#lkmp/permit'
+import { Vocabulary } from '#lkmp/vocabulary'
 import { McpServer } from '#mcp/server'
-import { FellingPermits } from '#miskai/permits'
-import { Spinta } from '#miskai/spinta'
-import { permitsByParcelTool } from '#miskai/tools'
+import { Reader } from '#site/reader'
 import { VERSION } from '#version'
 
 const INSTRUCTIONS =
-  "Lithuania's felling permits (leidimai kirsti mišką), from the State Forest Service's open data on " +
-  'get.data.gov.lt: the permits on one cadastral parcel with miskai_permits_by_parcel. The data is a snapshot ' +
-  '(each answer says when it last changed), not the live register, and CC BY 4.0: name Valstybinė miškų tarnyba ' +
-  'as its source, as every answer does.'
+  "Lithuania's valid felling permits (leidimai kirsti mišką), from the State Forest Service's (VMT) live map of " +
+  'permits at atvira.amvmt.lt, updated daily: the permits on a parcel or forest quarter (miskai_permits_by_parcel), ' +
+  'near a point (miskai_permits_near), summed for an area (miskai_permits_in), and one permit with its polygon ' +
+  '(miskai_permit). VMT publishes the map as open data with no licence stated: name Valstybinė miškų tarnyba as ' +
+  'the source, as every answer does.'
 
-/** The server config describes: its one tool reads one API, through one client and one pace. */
+/** The server config describes: its tools read one layer, through one reader and one pace. */
 export function serverFor(config: Config): McpServer {
-  const api = new Spinta(originOf(config.api), config.pace, config.userAgent)
+  const layer = new Layer(originOf(config.layer), new Reader(config.pace, config.userAgent))
+  const map = { layer, vocabulary: new Vocabulary(layer), today: config.today }
   return new McpServer({ name: 'miskai', version: VERSION, instructions: INSTRUCTIONS }, [
-    permitsByParcelTool(new FellingPermits(api)),
+    permitsByParcelTool(map),
+    permitsNearTool(map),
+    permitsInTool(map),
+    permitTool(map),
   ])
 }
 
-/** The API as a URL, refused at start where it is no origin, where otherwise every call would be "unreachable". */
-function originOf(api: string): URL {
+/** The layer as a URL, refused at start where it is no web address, where every call would be "unreachable". */
+function originOf(layer: string): URL {
   let url: URL | null = null
   try {
-    url = new URL(api)
+    url = new URL(layer)
   } catch {
     // Said below, with the rest.
   }
-  if (url === null || url.host === '') {
-    throw new ConfigError(`the API must be an origin such as https://get.data.gov.lt, not "${api}"`)
+  if (url === null || url.host === '' || !url.protocol.startsWith('http')) {
+    throw new ConfigError(
+      `the layer must be a web address such as ${'https://services6.arcgis.com/…'}, not "${layer}"`,
+    )
   }
   return url
 }

@@ -1,0 +1,99 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(savivaldybe = 38) AND (kirtimo_rusis = 'Plynas kirtimas') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outStatistics": "[{\"statisticType\":\"count\",\"onStatisticField\":\"ObjectId\",\"outStatisticFieldName\":\"n\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"kertamas_plotas\",\"outStatisticFieldName\":\"ha\"},{\"statisticType\":\"sum\",\"onStatisticField\":\"turis\",\"outStatisticFieldName\":\"m3\"}]",
+  "groupByFieldsForStatistics": "vyraujantys_medziai",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "n",
+    "type": "esriFieldTypeInteger",
+    "alias": "n",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "ha",
+    "type": "esriFieldTypeDouble",
+    "alias": "ha",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "m3",
+    "type": "esriFieldTypeDouble",
+    "alias": "m3",
+    "sqlType": "sqlTypeFloat",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "vyraujantys_medziai",
+    "type": "esriFieldTypeString",
+    "alias": "vyraujantys_medziai",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "features": [
+   {
+    "attributes": {
+     "n": 139,
+     "ha": 111.30000088363886,
+     "m3": 23910.179999999997,
+     "vyraujantys_medziai": "Beržas"
+    }
+   },
+   {
+    "attributes": {
+     "n": 16,
+     "ha": 14.49999988079071,
+     "m3": 3167.5899999999997,
+     "vyraujantys_medziai": "Drebulė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 65,
+     "ha": 51.500000447034836,
+     "m3": 14071.620000000003,
+     "vyraujantys_medziai": "Eglė"
+    }
+   },
+   {
+    "attributes": {
+     "n": 88,
+     "ha": 73.10000018775463,
+     "m3": 19087.4,
+     "vyraujantys_medziai": "Juodalksnis"
+    }
+   },
+   {
+    "attributes": {
+     "n": 364,
+     "ha": 342.5000017657876,
+     "m3": 95626.52999999997,
+     "vyraujantys_medziai": "Pušis"
+    }
+   }
+  ]
+ }
+}

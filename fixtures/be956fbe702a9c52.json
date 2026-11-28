@@ -1,0 +1,386 @@
+{
+ "query": {
+  "f": "json",
+  "where": "(savivaldybe = 38) AND (kirtimo_rusis = 'Plynas kirtimas') AND (galioja_iki >= DATE '2026-11-28' AND leid_busena <> 'CANCELLED')",
+  "outFields": "id,tipas,leid_busena,galioja_nuo,galioja_iki,kadastrinis_nr,padalinys,girininkija,kvartalas,sklypas,kertamas_plotas,turis,vyraujantys_medziai,kirtimo_rusis,atkurimo_budas,nuosavybes_forma,savivaldybe",
+  "orderByFields": "galioja_nuo DESC,id",
+  "resultRecordCount": "10",
+  "returnGeometry": "false"
+ },
+ "answer": {
+  "objectIdFieldName": "ObjectId",
+  "uniqueIdField": {
+   "name": "ObjectId",
+   "isSystemMaintained": true
+  },
+  "globalIdFieldName": "GlobalID",
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+   "wkid": 102100,
+   "latestWkid": 3857
+  },
+  "fields": [
+   {
+    "name": "id",
+    "type": "esriFieldTypeInteger",
+    "alias": "id",
+    "sqlType": "sqlTypeInteger",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "tipas",
+    "type": "esriFieldTypeString",
+    "alias": "tipas",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "leid_busena",
+    "type": "esriFieldTypeString",
+    "alias": "Leidimo/pranešimo būsena",
+    "sqlType": "sqlTypeOther",
+    "length": 256,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "galioja_nuo",
+    "type": "esriFieldTypeDate",
+    "alias": "galioja_nuo",
+    "sqlType": "sqlTypeTimestamp2",
+    "length": 8,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "galioja_iki",
+    "type": "esriFieldTypeDate",
+    "alias": "galioja_iki",
+    "sqlType": "sqlTypeTimestamp2",
+    "length": 8,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "kadastrinis_nr",
+    "type": "esriFieldTypeString",
+    "alias": "kadastrinis_nr",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "padalinys",
+    "type": "esriFieldTypeString",
+    "alias": "padalinys",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "girininkija",
+    "type": "esriFieldTypeString",
+    "alias": "VMU girininkija",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "kvartalas",
+    "type": "esriFieldTypeSmallInteger",
+    "alias": "kvartalas",
+    "sqlType": "sqlTypeSmallInt",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "sklypas",
+    "type": "esriFieldTypeString",
+    "alias": "sklypas",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "kertamas_plotas",
+    "type": "esriFieldTypeSingle",
+    "alias": "kertamas_plotas",
+    "sqlType": "sqlTypeReal",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "turis",
+    "type": "esriFieldTypeDouble",
+    "alias": "turis",
+    "sqlType": "sqlTypeOther",
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "vyraujantys_medziai",
+    "type": "esriFieldTypeString",
+    "alias": "vyraujantys_medziai",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "kirtimo_rusis",
+    "type": "esriFieldTypeString",
+    "alias": "kirtimo_rusis",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "atkurimo_budas",
+    "type": "esriFieldTypeString",
+    "alias": "atkurimo_budas",
+    "sqlType": "sqlTypeNVarchar",
+    "length": 4000,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "nuosavybes_forma",
+    "type": "esriFieldTypeString",
+    "alias": "nuosavybes_forma",
+    "sqlType": "sqlTypeOther",
+    "length": 256,
+    "domain": null,
+    "defaultValue": null
+   },
+   {
+    "name": "savivaldybe",
+    "type": "esriFieldTypeInteger",
+    "alias": "savivaldybe",
+    "sqlType": "sqlTypeOther",
+    "domain": null,
+    "defaultValue": null
+   }
+  ],
+  "exceededTransferLimit": true,
+  "features": [
+   {
+    "attributes": {
+     "id": 12614703,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3810/0001:0223",
+     "padalinys": "Druskininkų",
+     "girininkija": "Musteikos",
+     "kvartalas": 83,
+     "sklypas": "308a",
+     "kertamas_plotas": 0.5,
+     "turis": 88,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614704,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3883/0004:0445",
+     "padalinys": "Varėnos",
+     "girininkija": "Kaniavos",
+     "kvartalas": 10,
+     "sklypas": "363",
+     "kertamas_plotas": 0.2,
+     "turis": 85,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614705,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3883/0004:0445",
+     "padalinys": "Varėnos",
+     "girininkija": "Kaniavos",
+     "kvartalas": 29,
+     "sklypas": "356",
+     "kertamas_plotas": 0.4,
+     "turis": 141,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614706,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3883/0004:0445",
+     "padalinys": "Varėnos",
+     "girininkija": "Kaniavos",
+     "kvartalas": 34,
+     "sklypas": "304",
+     "kertamas_plotas": 0.2,
+     "turis": 46,
+     "vyraujantys_medziai": "Beržas",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško žėlimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614708,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3808/0003:0174",
+     "padalinys": "Varėnos",
+     "girininkija": "Glūko",
+     "kvartalas": 140,
+     "sklypas": "346, 347, 348",
+     "kertamas_plotas": 2.3,
+     "turis": 631.46,
+     "vyraujantys_medziai": "Juodalksnis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško žėlimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614744,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795737600000,
+     "galioja_iki": 1827187200000,
+     "kadastrinis_nr": "3803/0005:0054",
+     "padalinys": "Varėnos",
+     "girininkija": "Kaniavos",
+     "kvartalas": 363,
+     "sklypas": "305",
+     "kertamas_plotas": 0.7,
+     "turis": 175.33,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614641,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795651200000,
+     "galioja_iki": 1827100800000,
+     "kadastrinis_nr": "3810/0004:0102",
+     "padalinys": "Druskininkų",
+     "girininkija": "Musteikos",
+     "kvartalas": 62,
+     "sklypas": "349a",
+     "kertamas_plotas": 1.4,
+     "turis": 407,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614643,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795651200000,
+     "galioja_iki": 1827100800000,
+     "kadastrinis_nr": "3810/0004:0102",
+     "padalinys": "Druskininkų",
+     "girininkija": "Musteikos",
+     "kvartalas": 63,
+     "sklypas": "331a; 331b",
+     "kertamas_plotas": 1.5,
+     "turis": 420,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Mišrus atkūrimo būdas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614644,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795651200000,
+     "galioja_iki": 1827100800000,
+     "kadastrinis_nr": "3810/0004:0102",
+     "padalinys": "Druskininkų",
+     "girininkija": "Musteikos",
+     "kvartalas": 63,
+     "sklypas": "331a",
+     "kertamas_plotas": 0.1,
+     "turis": 28,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   },
+   {
+    "attributes": {
+     "id": 12614655,
+     "tipas": "biržė",
+     "leid_busena": "ISSUED",
+     "galioja_nuo": 1795651200000,
+     "galioja_iki": 1827100800000,
+     "kadastrinis_nr": "3860/0007:0046",
+     "padalinys": "Varėnos",
+     "girininkija": "Glūko",
+     "kvartalas": 56,
+     "sklypas": "330",
+     "kertamas_plotas": 0.5,
+     "turis": 149,
+     "vyraujantys_medziai": "Pušis",
+     "kirtimo_rusis": "Plynas kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   }
+  ]
+ }
+}

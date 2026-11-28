@@ -5,7 +5,7 @@ export class TooLargeError extends ToolError {
   override name = 'TooLargeError'
   constructor(limit: number) {
     super(
-      `data.gov.lt's API answered more than the ${limit / (1024 * 1024)} MB this server reads, so nothing was read`,
+      `VMT's map service answered more than the ${limit / (1024 * 1024)} MB this server reads, so nothing was read`,
     )
   }
 }

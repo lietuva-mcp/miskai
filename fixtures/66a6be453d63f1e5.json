@@ -1,0 +1,99 @@
+{
+ "query": {
+  "f": "geojson",
+  "where": "id = 12406377",
+  "outFields": "id,tipas,leid_busena,galioja_nuo,galioja_iki,kadastrinis_nr,padalinys,girininkija,kvartalas,sklypas,kertamas_plotas,turis,vyraujantys_medziai,kirtimo_rusis,atkurimo_budas,nuosavybes_forma,savivaldybe",
+  "returnGeometry": "true",
+  "outSR": "4326",
+  "geometryPrecision": "5",
+  "maxAllowableOffset": "0.00005"
+ },
+ "answer": {
+  "type": "FeatureCollection",
+  "crs": {
+   "type": "name",
+   "properties": {
+    "name": "EPSG:4326"
+   }
+  },
+  "features": [
+   {
+    "type": "Feature",
+    "geometry": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        24.79396,
+        54.19234
+       ],
+       [
+        24.79396,
+        54.19227
+       ],
+       [
+        24.79316,
+        54.19225
+       ],
+       [
+        24.79274,
+        54.19215
+       ],
+       [
+        24.79266,
+        54.19221
+       ],
+       [
+        24.79281,
+        54.19234
+       ],
+       [
+        24.7927,
+        54.19248
+       ],
+       [
+        24.79233,
+        54.19268
+       ],
+       [
+        24.79235,
+        54.19297
+       ],
+       [
+        24.79273,
+        54.19274
+       ],
+       [
+        24.7938,
+        54.19254
+       ],
+       [
+        24.79396,
+        54.19234
+       ]
+      ]
+     ]
+    },
+    "properties": {
+     "id": 12406377,
+     "tipas": "biržė",
+     "leid_busena": "CANCELLED",
+     "galioja_nuo": 1715558400000,
+     "galioja_iki": 1747008000000,
+     "kadastrinis_nr": "3883/0012:0464",
+     "padalinys": "Varėnos",
+     "girininkija": "Kaniavos",
+     "kvartalas": 8,
+     "sklypas": "21c",
+     "kertamas_plotas": 0.4,
+     "turis": 164.1,
+     "vyraujantys_medziai": "Eglė",
+     "kirtimo_rusis": "Plynas sanitarinis kirtimas",
+     "atkurimo_budas": "Miško želdinimas",
+     "nuosavybes_forma": "privati",
+     "savivaldybe": 38
+    }
+   }
+  ]
+ }
+}

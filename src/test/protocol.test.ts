@@ -15,11 +15,10 @@ test('tools/list lists every tool, read-only, with its input schema', async () =
   const tools = (listed.result as { tools: Record<string, unknown>[] }).tools
   assert.deepEqual(
     tools.map((tool) => tool.name),
-    ['miskai_permits_by_parcel'],
+    ['miskai_permits_by_parcel', 'miskai_permits_near', 'miskai_permits_in', 'miskai_permit'],
   )
   for (const tool of tools) {
     assert.equal((tool.inputSchema as { type: string }).type, 'object')
-    assert.deepEqual((tool.inputSchema as { required: string[] }).required, ['parcel'])
     assert.equal((tool.annotations as { readOnlyHint: boolean }).readOnlyHint, true)
   }
 })
@@ -48,7 +47,7 @@ test('malformed JSON-RPC is answered with an error, and the server keeps serving
 test('the version the server answers with is the one package.json publishes', async () => {
   const pkg = JSON.parse(await readFile(new URL('../../package.json', import.meta.url), 'utf8'))
   assert.equal(VERSION, pkg.version)
-  const client = new Client(serverFor({ ...configFrom({}), api: 'http://127.0.0.1:9' }))
+  const client = new Client(serverFor({ ...configFrom({}), layer: 'http://127.0.0.1:9/layer/0' }))
   const initialized = await client.request('initialize', { protocolVersion: '2025-06-18' })
   await client.close()
   const result = initialized.result as { protocolVersion: string; serverInfo: { version: string } }
@@ -56,8 +55,16 @@ test('the version the server answers with is the one package.json publishes', as
   assert.equal(result.protocolVersion, '2025-06-18')
 })
 
-test('an API that is no origin stops the server being built', () => {
-  for (const api of ['', 'get.data.gov.lt', 'https://', 'mailto:someone']) {
-    assert.throws(() => serverFor({ ...configFrom({}), api }), /origin/, api)
+test('a layer that is no web address stops the server being built', () => {
+  for (const layer of ['', 'services6.arcgis.com', 'https://', 'mailto:someone']) {
+    assert.throws(() => serverFor({ ...configFrom({}), layer }), /web address/, layer)
   }
+})
+
+test('valid counts from the day it is in Vilnius', () => {
+  assert.match(configFrom({}).today(), /^\d{4}-\d{2}-\d{2}$/)
+  const vilnius = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Vilnius' }).format(
+    new Date(),
+  )
+  assert.equal(configFrom({}).today(), vilnius)
 })
