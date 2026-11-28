@@ -1,0 +1,543 @@
+{
+ "_data": [
+  {
+   "_id": "00c27426-37cb-4690-8e0d-c4a0c140c2eb",
+   "pavadinimas": "Zarasų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "01352d44-fd0f-45e1-ac74-335d7f361deb",
+   "pavadinimas": "Tauragės rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "07138f14-9bd7-4e45-ac53-cf79c097b505",
+   "pavadinimas": "Rokiškio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "09f092bb-05c3-47ba-bf9c-f002ddd21da5",
+   "pavadinimas": "Šalčininkų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "0a5954b2-51c1-4fb2-b3cd-0e1b78972bd3",
+   "pavadinimas": "Druskininkų miesto kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "0d896125-41f2-4c52-8b62-d401f0f906bc",
+   "pavadinimas": "Neringos miesto terit. iki 2011.12.31",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "1b6c2839-e880-43ed-af31-463baabe4847",
+   "pavadinimas": "Telšių rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "241c8a97-3e60-4c43-b903-5fd2737afdd4",
+   "pavadinimas": "Šiaulių teritorinis poskyris",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "2980067f-0da6-47e8-861f-1823325fb9a4",
+   "pavadinimas": "Mažeikių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "2ccda76d-f76c-459d-8d1d-8e2b539995d8",
+   "pavadinimas": "Širvintų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "2e7516f8-1a54-42aa-ab50-b4ea023c86eb",
+   "pavadinimas": "Šilutės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "2e98c586-42e2-4b11-b719-f5480f0f44d6",
+   "pavadinimas": "Ukmergės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "2ebb7505-b39c-4a66-866b-95a84ed640cd",
+   "pavadinimas": "Radviliškio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "2f54bf12-9354-40a5-be66-884ec29e4d94",
+   "pavadinimas": "Marijampolės teritorinis poskyris",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "3560cba9-ae7d-4a3b-8f9d-3691a67bc7a0",
+   "pavadinimas": "Lazdijų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "3798dc59-3bdd-4669-94cf-834eed7ef77b",
+   "pavadinimas": "Šiaulių rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "3821a348-f7d3-49ee-ac13-3a225245fb6f",
+   "pavadinimas": "Akmenės rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "38706181-3eda-4178-b1a6-ce6b306ad608",
+   "pavadinimas": "Šalčininkų rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "3bce3188-271f-45ab-94a9-636e19f0a009",
+   "pavadinimas": "Kelmės rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "405972d3-c3d4-489d-aecd-c8052da640ad",
+   "pavadinimas": "Panevėžio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "47a19e96-6502-468e-89ea-60cef95b9a6c",
+   "pavadinimas": "Utenos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "4b936f53-bda5-40db-8daa-d9bfd633e6a2",
+   "pavadinimas": "Vilniaus miesto terit. iki 2011.12.31",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "4bb03f0f-3fdd-450b-acd4-9d15a2bc0001",
+   "pavadinimas": "Šakių rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "4c44ca4e-539e-4896-a42f-fd8a6c972491",
+   "pavadinimas": "Joniškio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "4c9907d0-ab18-4423-be4e-59e45869af55",
+   "pavadinimas": "Prienų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "53920ae9-2870-479c-b1a0-8260cae52d05",
+   "pavadinimas": "Klaipėdos teritorinis poskyris",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "5782f28f-6943-4266-9db4-79fdac283d3d",
+   "pavadinimas": "Akmenės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "57d68c0b-a010-40db-a07f-7b761a22456f",
+   "pavadinimas": "Nemenčinės savivaldybės kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "59cb82d9-1f71-4813-b368-8a90de7e1704",
+   "pavadinimas": "Alytaus teritorinis poskyris",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "601b1391-bade-4461-912b-c5050e2c200f",
+   "pavadinimas": "Elektrėnų savivaldybės kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "6286ecdd-420c-47a5-9288-36dfc59d830b",
+   "pavadinimas": "Trakų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "6312de4a-2b9e-48d7-9421-e09198573016",
+   "pavadinimas": "Šiaulių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "662983ab-c521-4674-a57f-846b752339c9",
+   "pavadinimas": "Prienų rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "671649ee-caf4-4bfb-8945-9235e25edac6",
+   "pavadinimas": "Kaišiadorių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "67d46466-2950-4613-a236-d4327dc655df",
+   "pavadinimas": "Pagėgių rajono terit. iki 2011.12.31",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "68e3f4c4-8284-4c5d-8053-b2e59b2a3b02",
+   "pavadinimas": "Marijampolės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "6aaf7ed2-3c38-4394-a363-6c4dee037e62",
+   "pavadinimas": "Panevėžio teritorinis poskyris",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "6de66486-770e-4c7e-a9a5-48065d485c41",
+   "pavadinimas": "Švenčionių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "6e8ce168-67c9-4333-91b7-f446c837efdf",
+   "pavadinimas": "Anykščių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "704223b1-9a7d-4c10-a4ad-9b823489a30a",
+   "pavadinimas": "Alytaus rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "728c04cf-b447-40e9-8f72-cbd6fa876a1b",
+   "pavadinimas": "Kuršėnų kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4",
+   "pavadinimas": "Varėnos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "82857619-c24c-4164-b923-8eb18c0db122",
+   "pavadinimas": "Kelmės  rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "83c33f4a-dbea-4f03-9c16-4a49265924d0",
+   "pavadinimas": "Pakruojo rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "8eee9a03-69a8-437d-b9b4-fd067a21a98c",
+   "pavadinimas": "Miškų kontrolės skyrius",
+   "tmkp": {
+    "_id": "d2475857-e3bc-43e7-a68a-7e82b978cbe9"
+   }
+  },
+  {
+   "_id": "93a34b9d-bd7b-425e-9b41-bfccddad45d8",
+   "pavadinimas": "Kupiškio rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "94975a14-eb2e-4c55-9bfc-57615f03f373",
+   "pavadinimas": "Kauno rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "96145de2-0d69-4d1d-b500-2c9d70840a9e",
+   "pavadinimas": "Jonavos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "9cd59253-01d7-4f6e-a2df-c51cb31d99a4",
+   "pavadinimas": "Kupiškio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "aa73d84b-6345-407d-b988-1ca08441505b",
+   "pavadinimas": "Skuodo rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "ad85eb57-1d3b-42c6-b554-6cd217c15d8e",
+   "pavadinimas": "Vilkaviškio rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "b044f8ac-e325-4f0d-a02c-0a9d37e4a74b",
+   "pavadinimas": "Biržų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "b234e53f-6f27-43a9-8f2b-b8c19d7163f4",
+   "pavadinimas": "Pasvalio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "b36476b5-c82e-4a9b-8d55-83e2c3f45d23",
+   "pavadinimas": "Rietavo rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "b6614edd-b852-4f4b-a254-0c4165a96450",
+   "pavadinimas": "Vilniaus rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "c7e3fa39-1f46-48c1-9416-dda3767ead4a",
+   "pavadinimas": "Vilniaus teritorinis poskyris",
+   "tmkp": {
+    "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737"
+   }
+  },
+  {
+   "_id": "ca427983-3005-48c4-b91b-c7f87cdf980a",
+   "pavadinimas": "Jurbarko rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "cb19ea47-8fda-4cf4-9ad0-870b6527e86d",
+   "pavadinimas": "Ignalinos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "cc2fe0d5-8825-463e-b329-c7b6d19910c0",
+   "pavadinimas": "Tauragės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "cf310a56-20c2-4f5d-9d70-91c501f7591a",
+   "pavadinimas": "Kelmės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "cfb5f4b7-5d0e-4300-8ad1-40da0451f150",
+   "pavadinimas": "Joniškio rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "d66a6d00-fff9-4dfa-b052-ddcb57b4fee0",
+   "pavadinimas": "Kretingos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "d9a35829-1832-4605-bda5-6b26b418fe27",
+   "pavadinimas": "Rokiškio rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab"
+   }
+  },
+  {
+   "_id": "da66bb65-2d88-49ae-96ca-7dcaad3f6f98",
+   "pavadinimas": "Telšių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "db8355b1-9718-4798-82e7-e21008060d6d",
+   "pavadinimas": "Šilalės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "e1decfce-3180-487b-a33f-96d357daf3c7",
+   "pavadinimas": "Mažeikių rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "8b751d5a-2242-48e3-a617-30afe378f598"
+   }
+  },
+  {
+   "_id": "e39b7cdc-9492-4def-87f9-5cf1cb790b62",
+   "pavadinimas": "Šakių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8",
+   "pavadinimas": "Kėdainių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "e7603c4d-f756-4352-9d8c-67b546c09d1f",
+   "pavadinimas": "Vilkaviškio rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "6e4b62ab-237b-437f-9067-cc103607da5c"
+   }
+  },
+  {
+   "_id": "e7646970-b8a6-44b0-8182-0dcc3eaca8bb",
+   "pavadinimas": "Kauno teritorinis poskyris",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "ed400921-8c30-4a57-9190-3acdcabf5260",
+   "pavadinimas": "Molėtų rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "f1065746-f2e6-41d4-8f9d-9fb3a6c29682",
+   "pavadinimas": "Raseinių rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  },
+  {
+   "_id": "f1998616-5119-448d-a8be-529d388b26c4",
+   "pavadinimas": "Utenos teritorinis poskyris",
+   "tmkp": {
+    "_id": "336e7733-4659-4615-8b83-f7245dc1571c"
+   }
+  },
+  {
+   "_id": "f3eafcc0-cbb3-4cac-b5f0-4ec433598a26",
+   "pavadinimas": "Plungės rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "f85d963d-a0f5-4720-a9c1-19d551b5b1e4",
+   "pavadinimas": "Klaipėdos rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "b7087835-700a-450e-885e-fcf89252e974"
+   }
+  },
+  {
+   "_id": "f8cdaee8-4398-49dc-abdb-23c2925cc630",
+   "pavadinimas": "Marijampolės rajono  kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd"
+   }
+  },
+  {
+   "_id": "faa71bc2-2869-4396-ba22-c302ee3a9b1e",
+   "pavadinimas": "Jurbarko rajono kontroliuojama teritorija",
+   "tmkp": {
+    "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29"
+   }
+  }
+ ]
+}

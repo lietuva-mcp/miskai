@@ -1,0 +1,40 @@
+{
+ "_data": [
+  {
+   "_id": "2348486b-b67b-40d2-b2da-30e7c6445d29",
+   "pavadinimas": "Kauno TP"
+  },
+  {
+   "_id": "336e7733-4659-4615-8b83-f7245dc1571c",
+   "pavadinimas": "Utenos TP"
+  },
+  {
+   "_id": "6e4b62ab-237b-437f-9067-cc103607da5c",
+   "pavadinimas": "Alytaus TP"
+  },
+  {
+   "_id": "7b0386e9-e922-4888-b6e6-aa27baaa40bd",
+   "pavadinimas": "Marijampolës TP"
+  },
+  {
+   "_id": "8b751d5a-2242-48e3-a617-30afe378f598",
+   "pavadinimas": "Ðiauliø TP"
+  },
+  {
+   "_id": "8c08660b-8f28-4297-ab00-8c1a2ccc69ab",
+   "pavadinimas": "Panevëþio TP"
+  },
+  {
+   "_id": "b7087835-700a-450e-885e-fcf89252e974",
+   "pavadinimas": "Klaipëdos TP"
+  },
+  {
+   "_id": "d2475857-e3bc-43e7-a68a-7e82b978cbe9",
+   "pavadinimas": "Miðkø kontrolës skyrius"
+  },
+  {
+   "_id": "d728fa8f-e830-4d6c-87c8-6d226f664737",
+   "pavadinimas": "Vilniaus TP"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+  "name": "@lietuva-mcp/miskai",
+  "version": "0.1.0",
+  "description": "Lithuania's forest felling permits for Claude and any MCP client: the permits on a cadastral parcel, with the kind of cutting, the quarter and plots, the area and any dates, from the State Forest Service's open data. Zero dependencies.",
+  "type": "module",
+  "imports": {
+    "#*": "./src/*.ts"
+  },
+  "license": "MIT",
+  "bin": {
+    "miskai-mcp": "dist/main.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.6.0",
+  "scripts": {
+    "dev": "node src/main.ts",
+    "build": "tsc --noEmit && tsup",
+    "prepublishOnly": "npm run lint && npm test && npm run build",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "format": "biome check --write",
+    "lint": "biome check"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "^24.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lietuva-mcp/miskai.git"
+  },
+  "homepage": "https://github.com/lietuva-mcp/miskai",
+  "bugs": {
+    "url": "https://github.com/lietuva-mcp/miskai/issues"
+  },
+  "keywords": [
+    "lithuania",
+    "forestry",
+    "felling-permits",
+    "leidimai-kirsti-miska",
+    "open-data",
+    "mcp",
+    "model-context-protocol",
+    "claude"
+  ]
+}

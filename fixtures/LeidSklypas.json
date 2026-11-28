@@ -1,0 +1,688 @@
+{
+ "_data": [
+  {
+   "_id": "0a366961-91db-4e84-babb-9607ed7f13f2",
+   "leidimas": {
+    "_id": "9521061c-844b-4d53-a49a-e3d66715818e"
+   },
+   "kvartalo_nr": 220,
+   "sklypo_nr": "1",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "237fa661-84d3-4659-8e38-17fd1a9c4dd2",
+   "leidimas": {
+    "_id": "ed11edfb-cc14-4146-a38a-67baa6f874eb"
+   },
+   "kvartalo_nr": 109,
+   "sklypo_nr": "16",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "7344f033-413c-4af0-8dda-bd4e3f4ca0e2",
+   "leidimas": {
+    "_id": "ed11edfb-cc14-4146-a38a-67baa6f874eb"
+   },
+   "kvartalo_nr": 109,
+   "sklypo_nr": "9,10a,15",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "856cee35-415a-43fb-9b16-8b55de593a98",
+   "leidimas": {
+    "_id": "8175ff75-373b-41a7-b354-6543504a0e91"
+   },
+   "kvartalo_nr": 109,
+   "sklypo_nr": "2",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "a5976063-af86-478c-a7f2-65cdb733a60c",
+   "leidimas": {
+    "_id": "8175ff75-373b-41a7-b354-6543504a0e91"
+   },
+   "kvartalo_nr": 109,
+   "sklypo_nr": "1",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "8d7180f9-ec3b-4abb-91d9-1c7913acb6d2",
+   "leidimas": {
+    "_id": "b2f9e5eb-b566-4e66-8bcf-9f560ac8552a"
+   },
+   "kvartalo_nr": 133,
+   "sklypo_nr": "11,13",
+   "sklypo_dal": null
+  },
+  {
+   "_id": "b368310a-a9b5-480b-b1fa-5358011c0cf3",
+   "leidimas": {
+    "_id": "b2f9e5eb-b566-4e66-8bcf-9f560ac8552a"
+   },
+   "kvartalo_nr": 133,
+   "sklypo_nr": "11,12,13",
+   "sklypo_dal": null
+  },
+  {
+   "_id": "dd5b426d-8110-4694-bca1-b07e4ffc3727",
+   "leidimas": {
+    "_id": "00007717-0ac1-4bd5-b1be-e52024c4e43a"
+   },
+   "kvartalo_nr": 433,
+   "sklypo_nr": "11",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "0ea849d1-dd2e-4b5b-9a79-6040270a582f",
+   "leidimas": {
+    "_id": "a02bed8d-9eab-4cb6-a216-6c73f2445dd3"
+   },
+   "kvartalo_nr": 160,
+   "sklypo_nr": "1,2,2a,3",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "4279cfa9-cbf7-44a6-b530-a8bf3c1b9814",
+   "leidimas": {
+    "_id": "89bc7b2e-f3d1-444e-be0e-9063aab009ed"
+   },
+   "kvartalo_nr": 144,
+   "sklypo_nr": "22,23,24,24a",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "745d8098-59d4-4053-bb3b-8cdc886d4dc1",
+   "leidimas": {
+    "_id": "89bc7b2e-f3d1-444e-be0e-9063aab009ed"
+   },
+   "kvartalo_nr": 144,
+   "sklypo_nr": "2",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "0323ec1d-6201-497a-a0a2-6a3a17e42b54",
+   "leidimas": {
+    "_id": "8c8e28c0-254d-460f-9cd0-4903ee7e1b9b"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "3",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "05c3e7a0-2a89-4215-b2c9-b851d9930117",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "2",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "08737a4f-f062-47df-af66-987e3b55b8e2",
+   "leidimas": {
+    "_id": "b08e6fd5-6ccd-4baa-90a7-0f904fc180ff"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "1",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "0a150076-e89f-46bf-a4d6-a6e954ebbd02",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "7",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "0a4e3c9b-9a0f-4ef4-b29d-fa6b186fcac7",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "18",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "0fad844e-feaf-4a53-b5e1-d6235196372d",
+   "leidimas": {
+    "_id": "189e116c-a0fe-4682-8c83-c2efcfb141aa"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "10,11",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "0fdc38f1-91a1-445b-b207-37e1afd22870",
+   "leidimas": {
+    "_id": "8e6e6261-9f3b-4e31-8835-99efde0476fd"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "15,18b",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "169087cf-aea4-48d2-9e29-6372d7769d93",
+   "leidimas": {
+    "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "10a,13",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "178c8904-7687-43fa-8a07-7a27cb64be9b",
+   "leidimas": {
+    "_id": "8e6e6261-9f3b-4e31-8835-99efde0476fd"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "12",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "190c3c62-1556-4ace-ab22-f308e5441b3d",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "14",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "1f23b062-34af-4775-aaf0-71b049f8d441",
+   "leidimas": {
+    "_id": "67cc7d64-6307-406a-a0c2-cefdc5f9f399"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "17",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "242bcad0-1d77-45e8-bf7c-b3dfdd35fd1a",
+   "leidimas": {
+    "_id": "aa460ed8-d15c-42bd-89c3-6d36d94e5565"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "18",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "27698a29-0ddf-473a-9466-1eed19fc55c0",
+   "leidimas": {
+    "_id": "d2b7b5f7-4fc9-4d92-a8be-c989b927d31f"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "16",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "287848d3-3629-4fb4-a9d0-53394e420eec",
+   "leidimas": {
+    "_id": "542cb60e-9f4d-4439-9653-30a3c15df98e"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "13",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "3c97c878-f2a9-4287-b5f6-51e898375b28",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "11",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "4b3b4bdf-bca7-4594-b300-92359da1eda1",
+   "leidimas": {
+    "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "5",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "52fdd02c-da7d-4ed2-bb8c-f47ad7bb2dde",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "8",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "5632affc-c68e-4701-a06e-b6cbda65ee39",
+   "leidimas": {
+    "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "7",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "62d7b357-22a9-4dae-92b6-ac294b07a492",
+   "leidimas": {
+    "_id": "542cb60e-9f4d-4439-9653-30a3c15df98e"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "10",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "65783c9a-5138-4abd-8a38-bf4170987582",
+   "leidimas": {
+    "_id": "3393f4ca-61dc-4c38-ad73-b7ebc0878387"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "12",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "67377cb0-1a9c-4fab-9675-89fe042d576d",
+   "leidimas": {
+    "_id": "8c8e28c0-254d-460f-9cd0-4903ee7e1b9b"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "5",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "682ab0c0-4218-4856-86a7-e9a8a9dbfbed",
+   "leidimas": {
+    "_id": "67cc7d64-6307-406a-a0c2-cefdc5f9f399"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "1",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "69448624-7d2f-448a-8231-2bd697ce54a4",
+   "leidimas": {
+    "_id": "3393f4ca-61dc-4c38-ad73-b7ebc0878387"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "14",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "696b764b-e0b8-462f-96f5-885afa37d168",
+   "leidimas": {
+    "_id": "1baa9359-5d62-4285-8c4d-f0bab7eaff1e"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "6",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "6d5af925-1f7e-4b17-977b-b8818ee8ab2f",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "12",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "6e95ba34-2e53-4bfa-ac09-90fc33a0006c",
+   "leidimas": {
+    "_id": "290e77d4-95c6-4d6d-996e-fb4fa3b574b1"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "16",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "7acce3ef-b006-48ae-b98f-ac1b478ef072",
+   "leidimas": {
+    "_id": "290e77d4-95c6-4d6d-996e-fb4fa3b574b1"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "13",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "7c6cb42a-9166-4dea-9b35-33f2816ef4ae",
+   "leidimas": {
+    "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "2",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "871af435-063a-40d9-b74f-c43eff728b75",
+   "leidimas": {
+    "_id": "1baa9359-5d62-4285-8c4d-f0bab7eaff1e"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "16",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "8c6b9d64-c511-4551-b17a-82e7633bdfe8",
+   "leidimas": {
+    "_id": "bcc914cd-e3e4-4685-a682-0130648f902d"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "2",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "8db6b882-9d3d-4bb1-abbb-a81c3cfd4e5f",
+   "leidimas": {
+    "_id": "b08e6fd5-6ccd-4baa-90a7-0f904fc180ff"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "3",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "8dccd0ac-f210-41cb-a817-03043e9795ae",
+   "leidimas": {
+    "_id": "aa460ed8-d15c-42bd-89c3-6d36d94e5565"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "10,11",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "902bfef8-f9b5-4ed9-9c3e-92c4b59e3f20",
+   "leidimas": {
+    "_id": "5dea6c3e-8f3e-4177-8e5e-3b2d4f174fab"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "16",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "9dec63e3-0b42-42d0-81ec-532f8e3171bc",
+   "leidimas": {
+    "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "9",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "a1a6b5e2-a2dc-407b-ba1f-9340fd58f9b0",
+   "leidimas": {
+    "_id": "8c8e28c0-254d-460f-9cd0-4903ee7e1b9b"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "10a,15",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "a4facdcd-e3a7-4d60-a562-071cb89ffafd",
+   "leidimas": {
+    "_id": "8e6e6261-9f3b-4e31-8835-99efde0476fd"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "9",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "aa33a026-7213-4d6c-9e17-4a7a8625d60b",
+   "leidimas": {
+    "_id": "67cc7d64-6307-406a-a0c2-cefdc5f9f399"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "12",
+   "sklypo_dal": "d"
+  },
+  {
+   "_id": "bc93a05a-1acd-4f6f-9536-25c0a05fcd90",
+   "leidimas": {
+    "_id": "d2b7b5f7-4fc9-4d92-a8be-c989b927d31f"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "6",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "be129501-299a-48a0-a0d8-419c0f1d79be",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "1",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "bef27371-97f6-4b2f-a728-04878cd32c5e",
+   "leidimas": {
+    "_id": "1196c9d6-a361-4507-a467-f788b7d7b25e"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "12",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "c6e5baf0-2d05-4a51-8a3b-e87245c9bb5e",
+   "leidimas": {
+    "_id": "32135bdc-d16e-402c-8819-cf773091ef27"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "14",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "cf15be32-cd10-42bf-88f3-b335291e7c00",
+   "leidimas": {
+    "_id": "5dea6c3e-8f3e-4177-8e5e-3b2d4f174fab"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "14",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "d1f9ee55-af06-476d-b90c-b03b6146520c",
+   "leidimas": {
+    "_id": "8e6e6261-9f3b-4e31-8835-99efde0476fd"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "4",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "d3730444-59c3-45bc-be1f-68a7ad7c77e4",
+   "leidimas": {
+    "_id": "b08e6fd5-6ccd-4baa-90a7-0f904fc180ff"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "8",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "d80c7677-9224-4a29-a207-78ddac72f845",
+   "leidimas": {
+    "_id": "32135bdc-d16e-402c-8819-cf773091ef27"
+   },
+   "kvartalo_nr": 19,
+   "sklypo_nr": "11",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "d8928527-5349-4bc4-a83e-16b7d6b915c2",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "17",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "da31c28d-05bc-4413-81bc-30d572cebe0c",
+   "leidimas": {
+    "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "4a,4c",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "de551cf1-f95d-4bb8-9f17-a19baf7fac30",
+   "leidimas": {
+    "_id": "32a300a5-d6c9-4210-a6c6-7adba8e47e00"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "2",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "df9b3fb2-233d-45d2-9822-ac1088ff8072",
+   "leidimas": {
+    "_id": "290e77d4-95c6-4d6d-996e-fb4fa3b574b1"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "17",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "e239acee-a752-4ca3-8180-0160aa885f54",
+   "leidimas": {
+    "_id": "189e116c-a0fe-4682-8c83-c2efcfb141aa"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "18",
+   "sklypo_dal": "a"
+  },
+  {
+   "_id": "e33bd616-a998-416d-a9d0-729ba38bf853",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "14",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "e509f0ba-dc8e-4bf8-8186-191100e483ba",
+   "leidimas": {
+    "_id": "32135bdc-d16e-402c-8819-cf773091ef27"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "16",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "f023d51f-6a0a-4a88-90f4-96db63ca37a8",
+   "leidimas": {
+    "_id": "c3ded77a-adca-4690-8525-5f877edb7d50"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "1",
+   "sklypo_dal": "d"
+  },
+  {
+   "_id": "f2bffb1c-125c-41f8-9e45-575086a44d7a",
+   "leidimas": {
+    "_id": "5dea6c3e-8f3e-4177-8e5e-3b2d4f174fab"
+   },
+   "kvartalo_nr": 19,
+   "sklypo_nr": "11",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "04e57beb-3ad9-4cfa-a353-e477064256ea",
+   "leidimas": {
+    "_id": "ed1bbd18-09e9-4efb-b1aa-642e0d8909ed"
+   },
+   "kvartalo_nr": 17,
+   "sklypo_nr": "17",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "39206b2e-46e2-40d3-a00e-b1819c0e34af",
+   "leidimas": {
+    "_id": "f516ef93-93fb-4c10-aa0a-c406809c513e"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "3",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "6d73fc6a-d563-47a4-8759-71042722d4bf",
+   "leidimas": {
+    "_id": "d527b664-3544-42ce-862c-6a1e5e00a92e"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "7",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "84a74a3e-14ce-43d0-b11e-71296eb573a1",
+   "leidimas": {
+    "_id": "d527b664-3544-42ce-862c-6a1e5e00a92e"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "18",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "8ac28f79-5f0a-46f0-a29e-4921ede0b06a",
+   "leidimas": {
+    "_id": "f516ef93-93fb-4c10-aa0a-c406809c513e"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "1",
+   "sklypo_dal": "c"
+  },
+  {
+   "_id": "bed42a4c-31d4-40a2-bec5-cc50d434a7f6",
+   "leidimas": {
+    "_id": "ed1bbd18-09e9-4efb-b1aa-642e0d8909ed"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "13",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "d04de28e-674c-4c5e-b712-daf4c2b05629",
+   "leidimas": {
+    "_id": "e5b49f02-7ceb-465f-a049-2c4199788ab6"
+   },
+   "kvartalo_nr": 28,
+   "sklypo_nr": "12",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "daeb700f-1377-47d1-a139-ad1340ebc020",
+   "leidimas": {
+    "_id": "e5b49f02-7ceb-465f-a049-2c4199788ab6"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "14",
+   "sklypo_dal": ""
+  },
+  {
+   "_id": "dc585677-a9aa-46d6-bd97-c373c2fa3252",
+   "leidimas": {
+    "_id": "d527b664-3544-42ce-862c-6a1e5e00a92e"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "9",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "dd59f1c4-a316-4132-b058-f7c17ed3f39b",
+   "leidimas": {
+    "_id": "f516ef93-93fb-4c10-aa0a-c406809c513e"
+   },
+   "kvartalo_nr": 29,
+   "sklypo_nr": "8",
+   "sklypo_dal": "b"
+  },
+  {
+   "_id": "f7c65b4f-886d-4a74-a8dd-eacc8d286293",
+   "leidimas": {
+    "_id": "d527b664-3544-42ce-862c-6a1e5e00a92e"
+   },
+   "kvartalo_nr": 18,
+   "sklypo_nr": "16",
+   "sklypo_dal": "b"
+  }
+ ]
+}

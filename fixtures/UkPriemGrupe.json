@@ -1,0 +1,28 @@
+{
+ "_data": [
+  {
+   "_id": "227138d1-4ea8-447d-9250-da42455912c5",
+   "kategorija": "Dirvos gerinimo priemonės"
+  },
+  {
+   "_id": "299cfbe2-7b1d-40a3-8250-afb063cc4560",
+   "kategorija": "Tarpiniai kirtimai"
+  },
+  {
+   "_id": "7b77c378-ba10-472e-879b-ca98abd2b6c8",
+   "kategorija": "Įrenginiai ir jų priežiūra"
+  },
+  {
+   "_id": "b8caca15-d070-4802-a47f-8eb7b0bd0850",
+   "kategorija": "Kiti kirtimai"
+  },
+  {
+   "_id": "deb4a202-28f9-4db0-8114-d8db1c4b0465",
+   "kategorija": "Pagrindiniai kirtimai"
+  },
+  {
+   "_id": "ecd0c578-068e-4215-9775-bda3664d8250",
+   "kategorija": "Miško atkūrimas"
+  }
+ ]
+}

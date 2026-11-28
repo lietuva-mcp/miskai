@@ -1,0 +1,589 @@
+{
+ "_data": [
+  {
+   "_id": "016800f7-ff13-4207-b30e-43b62f135452",
+   "numeris": 448.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "6baf698e-3357-4177-ad1e-85db6075a9b8",
+   "numeris": 456.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "76739608-bdf0-4418-97c2-7fdb531c0805",
+   "numeris": 457.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "7fc66740-72da-47be-8cc4-e966983c6a69",
+   "numeris": 461.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "8175ff75-373b-41a7-b354-6543504a0e91",
+   "numeris": 33747.0,
+   "serija": "A",
+   "mu": {
+    "_id": "7fc7ecdd-d7b5-413a-8d07-cedab53bd199"
+   },
+   "ur_gir": {
+    "_id": "41f5afac-122b-46c9-b49a-a7a90128e615"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "881f3e34-b191-4c84-a97e-bd6b036b2787",
+   "numeris": 459.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "9521061c-844b-4d53-a49a-e3d66715818e",
+   "numeris": 452.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "c418c45a-decc-4516-a7a7-efd47812a84b",
+   "numeris": 460.0,
+   "serija": "123",
+   "mu": {
+    "_id": "7fc7ecdd-d7b5-413a-8d07-cedab53bd199"
+   },
+   "ur_gir": {
+    "_id": "41f5afac-122b-46c9-b49a-a7a90128e615"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "ddfa17e7-15fb-41bb-84c9-623508ed769b",
+   "numeris": 455.0,
+   "serija": "123",
+   "mu": {
+    "_id": "d2a10202-7b78-4f8a-b93e-0b9f27756760"
+   },
+   "ur_gir": {
+    "_id": "e5f2e0cd-6da4-4967-8e5b-48618d563d7b"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "ed11edfb-cc14-4146-a38a-67baa6f874eb",
+   "numeris": 44187.0,
+   "serija": "A",
+   "mu": {
+    "_id": "7fc7ecdd-d7b5-413a-8d07-cedab53bd199"
+   },
+   "ur_gir": {
+    "_id": "41f5afac-122b-46c9-b49a-a7a90128e615"
+   },
+   "strukp": {
+    "_id": "e45a76bb-3b76-4caf-94de-a9d7235951b8"
+   },
+   "kad_sklypo_nr": 538000030002.0
+  },
+  {
+   "_id": "00007717-0ac1-4bd5-b1be-e52024c4e43a",
+   "numeris": 30724.0,
+   "serija": "A",
+   "mu": {
+    "_id": "8e0013d1-3fde-466f-92db-36312f9e9b4a"
+   },
+   "ur_gir": {
+    "_id": "1e38c748-fde7-435f-8497-b33265fee77d"
+   },
+   "strukp": {
+    "_id": "cb19ea47-8fda-4cf4-9ad0-870b6527e86d"
+   },
+   "kad_sklypo_nr": 456700030116.0
+  },
+  {
+   "_id": "b2f9e5eb-b566-4e66-8bcf-9f560ac8552a",
+   "numeris": 3949.0,
+   "serija": "A",
+   "mu": {
+    "_id": "8e0013d1-3fde-466f-92db-36312f9e9b4a"
+   },
+   "ur_gir": {
+    "_id": "32724e73-c920-45ad-b4e9-d46b4d0c7ae2"
+   },
+   "strukp": {
+    "_id": "cb19ea47-8fda-4cf4-9ad0-870b6527e86d"
+   },
+   "kad_sklypo_nr": 456700030116.0
+  },
+  {
+   "_id": "4053d035-e8db-41ea-b512-8838ae8e917d",
+   "numeris": 754.0,
+   "serija": "123",
+   "mu": {
+    "_id": "8e0013d1-3fde-466f-92db-36312f9e9b4a"
+   },
+   "ur_gir": {
+    "_id": "84f8be67-9ccc-4b0c-9a4e-b452c6565be0"
+   },
+   "strukp": {
+    "_id": "00c27426-37cb-4690-8e0d-c4a0c140c2eb"
+   },
+   "kad_sklypo_nr": 430100010120.0
+  },
+  {
+   "_id": "89bc7b2e-f3d1-444e-be0e-9063aab009ed",
+   "numeris": 10211.0,
+   "serija": "122",
+   "mu": {
+    "_id": "cad4c957-dd93-44e1-97ad-81f32ba350b3"
+   },
+   "ur_gir": {
+    "_id": "b03587b4-26d6-48b4-8c77-f74290b175c9"
+   },
+   "strukp": {
+    "_id": "00c27426-37cb-4690-8e0d-c4a0c140c2eb"
+   },
+   "kad_sklypo_nr": 430100010120.0
+  },
+  {
+   "_id": "a02bed8d-9eab-4cb6-a216-6c73f2445dd3",
+   "numeris": 21011.0,
+   "serija": "A",
+   "mu": {
+    "_id": "cad4c957-dd93-44e1-97ad-81f32ba350b3"
+   },
+   "ur_gir": {
+    "_id": "15b37ec2-9a62-4806-b0a9-370c1ff944d1"
+   },
+   "strukp": {
+    "_id": "00c27426-37cb-4690-8e0d-c4a0c140c2eb"
+   },
+   "kad_sklypo_nr": 430100010120.0
+  },
+  {
+   "_id": "0b9f9107-b0cc-48d7-99dc-d25ffa584c53",
+   "numeris": 1144.0,
+   "serija": "B",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "1196c9d6-a361-4507-a467-f788b7d7b25e",
+   "numeris": 75168.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "189e116c-a0fe-4682-8c83-c2efcfb141aa",
+   "numeris": 2287.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "1baa9359-5d62-4285-8c4d-f0bab7eaff1e",
+   "numeris": 2290.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "290e77d4-95c6-4d6d-996e-fb4fa3b574b1",
+   "numeris": 75169.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "32135bdc-d16e-402c-8819-cf773091ef27",
+   "numeris": 73833.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "32a300a5-d6c9-4210-a6c6-7adba8e47e00",
+   "numeris": 2107.0,
+   "serija": "C",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "3393f4ca-61dc-4c38-ad73-b7ebc0878387",
+   "numeris": 2286.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "4fd789ec-b643-4454-b339-4000ba0b9d3c",
+   "numeris": 2104.0,
+   "serija": "C",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "542cb60e-9f4d-4439-9653-30a3c15df98e",
+   "numeris": 2106.0,
+   "serija": "C",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "5dea6c3e-8f3e-4177-8e5e-3b2d4f174fab",
+   "numeris": 2288.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "67cc7d64-6307-406a-a0c2-cefdc5f9f399",
+   "numeris": 75167.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "8c8e28c0-254d-460f-9cd0-4903ee7e1b9b",
+   "numeris": 75166.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "8e6e6261-9f3b-4e31-8835-99efde0476fd",
+   "numeris": 12092.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "aa460ed8-d15c-42bd-89c3-6d36d94e5565",
+   "numeris": 73835.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "b08e6fd5-6ccd-4baa-90a7-0f904fc180ff",
+   "numeris": 73832.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "bcc914cd-e3e4-4685-a682-0130648f902d",
+   "numeris": 74106.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "bddcf09a-9d33-4f16-9c3a-b83829f3ad14",
+   "numeris": 2105.0,
+   "serija": "C",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "c3ded77a-adca-4690-8525-5f877edb7d50",
+   "numeris": 386.0,
+   "serija": "121",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "d2b7b5f7-4fc9-4d92-a8be-c989b927d31f",
+   "numeris": 1145.0,
+   "serija": "B",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "d527b664-3544-42ce-862c-6a1e5e00a92e",
+   "numeris": 2103.0,
+   "serija": "C",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "e5b49f02-7ceb-465f-a049-2c4199788ab6",
+   "numeris": 73836.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "ed1bbd18-09e9-4efb-b1aa-642e0d8909ed",
+   "numeris": 2481.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  },
+  {
+   "_id": "f516ef93-93fb-4c10-aa0a-c406809c513e",
+   "numeris": 2289.0,
+   "serija": "A",
+   "mu": {
+    "_id": "f1877b4f-f126-40e2-8deb-b599716b00b2"
+   },
+   "ur_gir": {
+    "_id": "142a9e45-f33f-43b2-871c-88566b634bce"
+   },
+   "strukp": {
+    "_id": "7f7f595a-ca6f-4204-bbca-c5a881b7a4f4"
+   },
+   "kad_sklypo_nr": 383300090152.0
+  }
+ ]
+}

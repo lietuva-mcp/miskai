@@ -1,0 +1,40 @@
+name: release
+
+# A v* tag publishes that version to npm through trusted publishing (OIDC): no token is stored anywhere, and npm
+# attaches provenance. Bump the version, then push the tag vX.Y.Z; nothing else publishes.
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: pnpm
+          registry-url: https://registry.npmjs.org
+
+      # Trusted publishing needs npm 11.5.1 or newer, which Node 24's bundled npm may not be.
+      - run: npm install -g npm@latest
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: The tag names package.json's version
+        run: test "v$(node -p "require('./package.json').version")" = "$GITHUB_REF_NAME"
+
+      # prepublishOnly runs lint, test and build first. A version already on npm (a tag pushed after a person's first
+      # publish) is left as it is.
+      - name: Publish, unless this version is already on npm
+        run: |
+          spec="$(node -p "const p = require('./package.json'); p.name + '@' + p.version")"
+          if npm view "$spec" version > /dev/null 2>&1; then echo "$spec is already on npm"; else npm publish --access public; fi
