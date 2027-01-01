@@ -9,6 +9,8 @@ district?", and it reads the State Forest Service's (Valstybinė miškų tarnyba
 
 Zero dependencies: Node's own `fetch`, and nothing else.
 
+**Lietuviškai:** Valstybinės miškų tarnybos galiojančių leidimų kirsti mišką žemėlapis: ką leidžiama kirsti sklype ar miško kvartale, kokie leidimai galioja šalia nurodytos vietos ir kiek jų iš viso savivaldybėje ar girininkijoje. Kaip įsidiegti: [lietuva.dev/lt/mcp/miskai](https://lietuva.dev/lt/mcp/miskai).
+
 ---
 
 ## What it can do
