@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.lietuva-mcp/miskai",
+  "title": "Miškai: felling permits",
+  "description": "Lithuania's valid felling permits: on a parcel, near a point or across a district.",
+  "websiteUrl": "https://lietuva.dev/mcp/miskai",
+  "repository": {
+    "url": "https://github.com/lietuva-mcp/miskai",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@lietuva-mcp/miskai",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

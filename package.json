@@ -1,6 +1,7 @@
 {
   "name": "@lietuva-mcp/miskai",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "io.github.lietuva-mcp/miskai",
   "description": "Lithuania's valid felling permits for Claude and any MCP client: on a parcel or forest quarter, near a point, summed for an area, and one with its polygon, from the State Forest Service's live map (atvira.amvmt.lt). Zero dependencies.",
   "type": "module",
   "imports": {
@@ -37,7 +38,7 @@
     "type": "git",
     "url": "git+https://github.com/lietuva-mcp/miskai.git"
   },
-  "homepage": "https://github.com/lietuva-mcp/miskai",
+  "homepage": "https://lietuva.dev/mcp/miskai",
   "bugs": {
     "url": "https://github.com/lietuva-mcp/miskai/issues"
   },
@@ -50,7 +51,10 @@
     "open-data",
     "mcp",
     "model-context-protocol",
-    "claude"
+    "claude",
+    "mcp-server",
+    "lietuva",
+    "ai-agents"
   ],
   "lietuva": {
     "domain": "amvmt.lt",
